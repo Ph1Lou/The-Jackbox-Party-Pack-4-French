@@ -7,7 +7,7 @@ Ce repository contient les traductions de la communauté française pour le jeu 
 | Jeu | Textes du jeu | Fichiers internes (images, polices, etc) |  Site internet (https://laboxdejack.fr/) | Doublage | Crédits |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
 | Fibbage 3 | ❌ | ❌ | ❌ | ❌ | |
-| Survive The Internet  | ✅ | ❌ | ❌ | ❌ | Félcon | 
+| Survive The Internet  | ✅ | ✅ | ❌ | ✅ (IA) | Félcon | 
 | Monster Seeking Monster  | ✅ | ✅ | ✅ | ❌ | fizzrocks et [Alexis](https://github.com/AlexisL61) |
 | Bracketeering | ✅ | ✅ | ✅ | ❌ | the_sign_painter |
 | Civic Doodle | ❌ | ❌ | ❌ | ❌ | |

@@ -4,19 +4,19 @@
         {
             "decoys": [
                 {
-                    "text": "Soyez là dans 5 minutes.",
+                    "text": "J’arrive dans 5 minutes.",
                     "type": "Negative"
                 },
                 {
-                    "text": "Soyez là dans 5 minutes.",
+                    "text": "J’arrive dans 5 minutes.",
                     "type": "Negative"
                 },
                 {
-                    "text": "Soyez là en 5 minutes.",
+                    "text": "J’arrive dans 5 minutes.",
                     "type": "Negative"
                 },
                 {
-                    "text": "Soyez là en 5 minutes.",
+                    "text": "J’arrive dans 5 minutes.",
                     "type": "Negative"
                 }
             ],
@@ -54,25 +54,25 @@
             "id": 43833,
             "choices": [],
             "prompt": {
-                "text": "Que diriez-vous à quelqu'un qui croit que l'atterrissage sur la lune était faux?"
+                "text": "Que diriez-vous à quelqu'un qui croit qu'on n'a jamais marché sur la Lune ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "C'est la pire journée",
+                    "text": "C'est la pire journée.",
                     "type": "Negative"
                 },
                 {
-                    "text": "C'est la pire journée",
+                    "text": "C'est la pire journée.",
                     "type": "Negative"
                 },
                 {
-                    "text": "C'est la pire journée",
+                    "text": "C'est la pire journée.",
                     "type": "Negative"
                 },
                 {
-                    "text": "C'est la pire journée",
+                    "text": "C'est la pire journée.",
                     "type": "Negative"
                 }
             ],
@@ -172,7 +172,7 @@
         {
             "decoys": [
                 {
-                    "text": "Ils valent 20 $!",
+                    "text": "Ils valent bien leurs 20 € !",
                     "Type": "Negative"
                 },
                 {
@@ -278,7 +278,7 @@
             "id": 43763,
             "choices": [],
             "prompt": {
-                "text": "Quelle est la chose que vous diriez à votre enfant de 10 ans ?"
+                "text": "Que diriez-vous à l'enfant de 10 ans que vous étiez ?"
             }
         },
         {
@@ -352,7 +352,7 @@
                     "type": "Negative"
                 },
                 {
-                    "text": "J\u2019adore regarder eux avec monenfants.",
+                    "text": "J’adore les regarder avec mes enfants.",
                     "type": "Negative"
                 }
             ],
@@ -368,19 +368,19 @@
         {
             "decoys": [
                 {
-                    "text": "J\u2019adore ma femme!",
+                    "text": "J’aime ma femme !",
                     "Type": "Negative"
                 },
                 {
-                    "text": "J\u2019adore ma femme!",
+                    "text": "J’aime ma femme !",
                     "type": "Negative"
                 },
                 {
-                    "text": "J\u2019adore ma femme!",
+                    "text": "J’aime ma femme !",
                     "type": "Negative"
                 },
                 {
-                    "text": "J\u2019aime ma femme!",
+                    "text": "J’aime ma femme !",
                     "type": "Negative"
                 }
             ],
@@ -390,25 +390,25 @@
             "id": 43917,
             "choices": [],
             "prompt": {
-                "text": "Qu'aimeriez vous crier si vous étiez dans le Grand Canyon ?"
+                "text": "Qu'aimeriez-vous crier si vous étiez dans le Grand Canyon ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Ils sont très libéraux.",
+                    "text": "Ils sont très à gauche.",
                     "type": "Negative"
                 },
                 {
-                    "text": "Ils sont très libéraux.",
+                    "text": "Ils sont très à gauche.",
                     "Type": "Negative"
                 },
                 {
-                    "text": "Ils sont très libéraux.",
+                    "text": "Ils sont très à gauche.",
                     "Type": "Negative"
                 },
                 {
-                    "text": "Ils sont très libéraux.",
+                    "text": "Ils sont très à gauche.",
                     "type": "Negative"
                 }
             ],
@@ -424,19 +424,19 @@
         {
             "decoys": [
                 {
-                    "text": "Qui suis-je pour dire que vous avez tort?",
+                    "text": "Qui suis-je pour dire que vous avez tort ?",
                     "Type": "Negative"
                 },
                 {
-                    "text": "Qui suis-je pour dire que vous vous trompez?",
+                    "text": "Qui suis-je pour dire que vous avez tort ?",
                     "type": "Negative"
                 },
                 {
-                    "text": "Qui suis-je Je dois dire que vous vous trompez?",
+                    "text": "Qui suis-je pour dire que vous avez tort ?",
                     "type": "Negative"
                 },
                 {
-                    "text": "Qui suis-je pour dire que vous vous trompez?",
+                    "text": "Qui suis-je pour dire que vous avez tort ?",
                     "type": "Negative"
                 }
             ],
@@ -446,7 +446,7 @@
             "id": 43806,
             "choices": [],
             "prompt": {
-                "text": "Quelle est votre opinion sur les négationnistes du changement climatique ?"
+                "text": "Quelle est votre opinion sur les climatosceptiques ?"
             }
         },
         {
@@ -508,7 +508,7 @@
         {
             "decoys": [
                 {
-                    "text": "Il est un homme puissant qui a des défauts.",
+                    "text": "C'est un homme puissant qui a des défauts.",
                     "type": "Negative"
                 },
                 {
@@ -592,7 +592,7 @@
         {
             "decoys": [
                 {
-                    "text": "Je dois réfléchir à ce sujet.",
+                    "text": "Je dois y réfléchir.",
                     "type": "Negative"
                 },
                 {
@@ -614,25 +614,25 @@
             "id": 43875,
             "choices": [],
             "prompt": {
-                "text": "Que diriez-vous à votre patron si vous êtes muté en Alaska ?"
+                "text": "Que diriez-vous à votre patron si vous étiez muté en Alaska ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Ils ne sont certainement pas pour moi.",
+                    "text": "Ce n’est vraiment pas pour moi.",
                     "type": "Negative"
                 },
                 {
-                    "text": "Ils ne sont certainement pas pour moi.",
+                    "text": "Ce n’est vraiment pas pour moi.",
                     "type": "Negative"
                 },
                 {
-                    "text": "Ils ne sont certainement pas pour moi.",
+                    "text": "Ce n’est vraiment pas pour moi.",
                     "type": "Negative"
                 },
                 {
-                    "text": "Ils ne sont certainement pas pour moi.",
+                    "text": "Ce n’est vraiment pas pour moi.",
                     "type": "Negative"
                 }
             ],
@@ -642,7 +642,7 @@
             "id": 43871,
             "choices": [],
             "prompt": {
-                "text": "Que pensez-vous des <i> Anges de la téléréalité <\/i> ?"
+                "text": "Que pensez-vous des <i>Anges de la téléréalité</i> ?"
             }
         },
         {
@@ -676,7 +676,7 @@
         {
             "decoys": [
                 {
-                    "text": "Êtes-vous fou?!",
+                    "text": "Êtes-vous fou ?!",
                     "type": "Negative"
                 },
                 {
@@ -704,19 +704,19 @@
         {
             "decoys": [
                 {
-                    "text": "Cela me trouble mais j\u2019aime ça.",
+                    "text": "Ça m’embrouille mais j’aime ça.",
                     "type": "Negative"
                 },
                 {
-                    "text": "Ça me déroute mais j\u2019aime ça.",
+                    "text": "Ça m’embrouille mais j’aime ça.",
                     "type": "Negative"
                 },
                 {
-                    "text": "Ça me déroute mais j\u2019aime ça.",
+                    "text": "Ça m’embrouille mais j’aime ça.",
                     "type": "Negative"
                 },
                 {
-                    "text": "Ça me confond mais j\u2019aime ça.",
+                    "text": "Ça m’embrouille mais j’aime ça.",
                     "type": "Negative"
                 }
             ],
@@ -726,7 +726,7 @@
             "id": 43863,
             "choices": [],
             "prompt": {
-                "text": "Que pensez-vous de <i> Game of Thrones <\/i> ?"
+                "text": "Que pensez-vous de <i>Game of Thrones</i> ?"
             }
         },
         {
@@ -736,15 +736,15 @@
                     "type": "Negative"
                 },
                 {
-                    "text": "Toute l'action me donne la nausée.",
+                    "text": "Toute cette action me donne la nausée.",
                     "type": "Negative"
                 },
                 {
-                    "text": "Toute l'action me donne la nausée.",
+                    "text": "Toute cette action me donne la nausée.",
                     "type": "Negative"
                 },
                 {
-                    "text": "Toute l'action me donne la nausée.",
+                    "text": "Toute cette action me donne la nausée.",
                     "Type": "Negative"
                 }
             ],
@@ -754,7 +754,7 @@
             "id": 43856,
             "choices": [],
             "prompt": {
-                "text": "Quelle est votre opinion générale sur les films <i> Transformers <\/i> ?"
+                "text": "Quelle est votre opinion générale sur les films <i>Transformers</i> ?"
             }
         },
         {
@@ -810,7 +810,7 @@
             "id": 43831,
             "choices": [],
             "prompt": {
-                "text": "Que voudriez vous dire à votre patron ?"
+                "text": "Que voudriez-vous dire à votre patron ?"
             }
         },
         {
@@ -844,19 +844,19 @@
         {
             "decoys": [
                 {
-                    "text": "Je suis reconnaissant de ne pas en avoir.",
+                    "text": "Heureusement que je n’en fais pas.",
                     "type": "Negative"
                 },
                 {
-                    "text": "Je suis reconnaissant de ne pas en avoir.",
+                    "text": "Heureusement que je n’en fais pas.",
                     "Type": "Negative"
                 },
                 {
-                    "text": "Je suis reconnaissant de ne pas en avoir.",
+                    "text": "Heureusement que je n’en fais pas.",
                     "Type": "Negative"
                 },
                 {
-                    "text": "Je suis reconnaissant de ne pas en avoir.",
+                    "text": "Heureusement que je n’en fais pas.",
                     "Type": "Negative"
                 }
             ],
@@ -872,19 +872,19 @@
         {
             "decoys": [
                 {
-                    "text": "Je pense que leurs costumes ont l\u2019air bien.",
+                    "text": "Je trouve leurs costumes plutôt chouettes.",
                     "type": "Negative"
                 },
                 {
-                    "text": "Je pense que leurs costumes ont l\u2019air bien.",
+                    "text": "Je trouve leurs costumes plutôt chouettes.",
                     "Type": "Negative"
                 },
                 {
-                    "text": "Je pense que leurs costumes ont l\u2019air bien.",
+                    "text": "Je trouve leurs costumes plutôt chouettes.",
                     "Type": "Negative"
                 },
                 {
-                    "text": "Je pense que leurs costumes ont l\u2019air bien.",
+                    "text": "Je trouve leurs costumes plutôt chouettes.",
                     "Type": "Negative"
                 }
             ],
@@ -900,19 +900,19 @@
         {
             "decoys": [
                 {
-                    "text": "Vous ne me verrez jamais seul!",
+                    "text": "Vous ne m’y verrez jamais !",
                     "type": "Negative"
                 },
                 {
-                    "text": "Vous ne me verrez jamais seul!",
+                    "text": "Vous ne m’y verrez jamais !",
                     "type": "Negative"
                 },
                 {
-                    "text": "Vous ne me verrez jamais seul!",
+                    "text": "Vous ne m’y verrez jamais !",
                     "type": "Negative"
                 },
                 {
-                    "text": "Vous ne me verrez jamais seul!",
+                    "text": "Vous ne m’y verrez jamais !",
                     "Type": "Negative"
                 }
             ],
@@ -928,7 +928,7 @@
         {
             "decoys": [
                 {
-                    "text": "Je n\u2019ai pas d'espoir.",
+                    "text": "Je ne me fais pas d’illusions.",
                     "type": "Negative"
                 },
                 {
@@ -950,13 +950,13 @@
             "id": 43768,
             "choices": [],
             "prompt": {
-                "text": "Comment vous sentez-vous lorsque l'on vous dit qu'un technicien arrivera pour vous entre 8 heure et 18 heure ?"
+                "text": "Que ressentez-vous quand on vous dit qu'un technicien passera entre 8 heures et 18 heures ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Je vais directement au Hard Rock cafe.",
+                    "text": "Je vais directement au Hard Rock Cafe.",
                     "type": "Negative"
                 },
                 {
@@ -978,7 +978,7 @@
             "id": 43805,
             "choices": [],
             "prompt": {
-                "text": "Vous passez deux heures en Australie. Que faites-vous?"
+                "text": "Vous passez deux heures en Australie. Que faites-vous ?"
             }
         },
         {
@@ -1034,7 +1034,7 @@
             "id": 43817,
             "choices": [],
             "prompt": {
-                "text": "Quelque chose que vous aimeriez dire à votre voisin ?"
+                "text": "Qu'aimeriez-vous dire à votre voisin ?"
             }
         },
         {
@@ -1096,7 +1096,7 @@
         {
             "decoys": [
                 {
-                    "text": "Je soutiens leur droit de.",
+                    "text": "Je défends leur droit de le faire.",
                     "type": "Negative"
                 },
                 {
@@ -1118,7 +1118,7 @@
             "id": 43830,
             "choices": [],
             "prompt": {
-                "text": "Quelle est votre opinion sur les gens mettant du ketchup dans leur hot-dog ?"
+                "text": "Quelle est votre opinion sur les gens qui mettent du ketchup dans leur hot-dog ?"
             }
         },
         {
@@ -1236,7 +1236,7 @@
         {
             "decoys": [
                 {
-                    "text": "Ça m\u2019amène à la piste de danse.",
+                    "text": "Ça me donne envie de danser.",
                     "type": "Negative"
                 },
                 {
@@ -1348,7 +1348,7 @@
         {
             "decoys": [
                 {
-                    "text": "Ils ne sont généralement pas humble.",
+                    "text": "Ils ne sont généralement pas humbles.",
                     "type": "Negative"
                 },
                 {
@@ -1398,13 +1398,13 @@
             "id": 44163,
             "choices": [],
             "prompt": {
-                "text": "Si vous étiez un personnage de sitcom, quel serait votre slogan ?"
+                "text": "Si vous étiez un personnage de sitcom, quelle serait votre réplique culte ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Ici se trouve un homme dévoué à Dieu.",
+                    "text": "Ci-gît un homme dévoué à Dieu.",
                     "Type": "Negative"
                 },
                 {
@@ -1432,7 +1432,7 @@
         {
             "decoys": [
                 {
-                    "text": "Cela me fait me sentir en contact avec la nature.",
+                    "text": "Je me sens en contact avec la nature.",
                     "type": "Negative"
                 },
                 {
@@ -1488,7 +1488,7 @@
         {
             "decoys": [
                 {
-                    "text": "Faites vite !",
+                    "text": "Mais avancez !",
                     "type": "Negative"
                 },
                 {
@@ -1566,13 +1566,13 @@
             "id": 44172,
             "choices": [],
             "prompt": {
-                "text": "Quelque chose que vous aimeriez dire à votre chef ?"
+                "text": "Qu'aimeriez-vous dire à votre chef ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Ils me font me sentir pas propre.",
+                    "text": "Ils me dégoûtent.",
                     "type": "Negative"
                 },
                 {
@@ -1650,7 +1650,7 @@
             "id": 44170,
             "choices": [],
             "prompt": {
-                "text": "Comment décririez-vous la personne la plus ennuyeuse au travail / à l\u2019école ?"
+                "text": "Comment décririez-vous la personne la plus agaçante au travail ou à l’école ?"
             }
         },
         {
@@ -1684,7 +1684,7 @@
         {
             "decoys": [
                 {
-                    "text": "Être gentil avec eux.",
+                    "text": "Être gentil.",
                     "type": "Negative"
                 },
                 {
@@ -1734,13 +1734,13 @@
             "id": 45017,
             "choices": [],
             "prompt": {
-                "text": "Que pensez-vous des compétitions de nourriture ?"
+                "text": "Que pensez-vous des concours de gros mangeurs ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Femme heureuse,vie heureuse.",
+                    "text": "Femme heureuse, vie heureuse.",
                     "type": "Positive"
                 },
                 {
@@ -1790,7 +1790,7 @@
             "id": 44989,
             "choices": [],
             "prompt": {
-                "text": "Racontez votre expérience sur les hôtels pas chers ?"
+                "text": "Racontez votre expérience des hôtels pas chers."
             }
         },
         {
@@ -1874,13 +1874,13 @@
             "id": 44983,
             "choices": [],
             "prompt": {
-                "text": "Que voudriez vous dire à Brad Pitt ?"
+                "text": "Que voudriez-vous dire à Brad Pitt ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Ca me fait sentir intelligent !",
+                    "text": "Je me sens intelligent !",
                     "type": "Positive"
                 },
                 {
@@ -1902,13 +1902,13 @@
             "id": 44987,
             "choices": [],
             "prompt": {
-                "text": "Décrivez la sensation quand votre entourage rigole à votre blague."
+                "text": "Que ressentez-vous quand les gens rient à votre blague ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Je pourrais vous sentir à un kilomètre de distance.",
+                    "text": "Je vous sens à un kilomètre.",
                     "type": "Negative"
                 },
                 {
@@ -1930,7 +1930,7 @@
             "id": 44982,
             "choices": [],
             "prompt": {
-                "text": "Qu\u2019aimeriez-vous dire à un gars qui porte trop d\u2019eau de Cologne ?"
+                "text": "Qu’aimeriez-vous dire à un homme qui met trop de parfum ?"
             }
         },
         {
@@ -1964,7 +1964,7 @@
         {
             "decoys": [
                 {
-                    "text": "Je suis super ennuyé !",
+                    "text": "Ça m’énerve au plus haut point !",
                     "Type": "Negative"
                 },
                 {
@@ -2020,7 +2020,7 @@
         {
             "decoys": [
                 {
-                    "text": "Personne n\u2019en a jamais utilisé une sur moi.",
+                    "text": "Personne ne m’en a jamais sorti.",
                     "type": "Negative"
                 },
                 {
@@ -2070,7 +2070,7 @@
             "id": 44968,
             "choices": [],
             "prompt": {
-                "text": "Qu'est ce que tous les riches ont en commun ?"
+                "text": "Qu'est-ce que tous les riches ont en commun ?"
             }
         },
         {
@@ -2216,7 +2216,7 @@
         {
             "decoys": [
                 {
-                    "text": "J\u2019aime le fait que vous vous souciez des autres",
+                    "text": "J’aime que vous pensiez d’abord aux autres.",
                     "type": "Positive"
                 },
                 {
@@ -2300,7 +2300,7 @@
         {
             "decoys": [
                 {
-                    "text": "Ils ont tendance à me crisper",
+                    "text": "Ils ont tendance à me crisper.",
                     "type": "Positive"
                 },
                 {
@@ -2322,7 +2322,7 @@
             "id": 44940,
             "choices": [],
             "prompt": {
-                "text": "Quelle est votre opinion sur les américains ?"
+                "text": "Quelle est votre opinion sur les Américains ?"
             }
         },
         {
@@ -2350,13 +2350,13 @@
             "id": 44971,
             "choices": [],
             "prompt": {
-                "text": "Décrivez brièvement ce que vous ressentez après avoir regardé une émission de télévision frénétique."
+                "text": "Décrivez brièvement ce que vous ressentez après avoir enchaîné tous les épisodes d'une série."
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Je suis un peu déçu.",
+                    "text": "S’ils sont assez grands, ça me va.",
                     "type": "Positive"
                 },
                 {
@@ -2384,7 +2384,7 @@
         {
             "decoys": [
                 {
-                    "text": "Impossible d'en faire plus.",
+                    "text": "Je ne les supporte plus.",
                     "type": "Negative"
                 },
                 {
@@ -2412,7 +2412,7 @@
         {
             "decoys": [
                 {
-                    "text": "Je suis tout à fait d\u2019accord.",
+                    "text": "Je suis tout à fait pour.",
                     "Type": "Negative"
                 },
                 {
@@ -2462,13 +2462,13 @@
             "id": 48535,
             "choices": [],
             "prompt": {
-                "text": "Décrivez brièvement ce que vous ressentez en traversant la sécurité d'un aéroport"
+                "text": "Décrivez brièvement ce que vous ressentez au contrôle de sécurité d'un aéroport."
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Ca me va",
+                    "text": "Oh, chacun fait comme il veut.",
                     "type": "Negative"
                 },
                 {
@@ -2490,7 +2490,7 @@
             "id": 45613,
             "choices": [],
             "prompt": {
-                "text": "Quelle est votre opinion sur les personnes qui prennent une douche la nuit ?"
+                "text": "Quelle est votre opinion sur les gens qui se douchent le soir ?"
             }
         },
         {
@@ -2552,7 +2552,7 @@
         {
             "decoys": [
                 {
-                    "text": "Mettez ça dans votre bouche et vous le regretterez",
+                    "text": "Mettez ça dans votre bouche et vous le regretterez.",
                     "type": "Negative"
                 },
                 {
@@ -2580,7 +2580,7 @@
         {
             "decoys": [
                 {
-                    "text": "Vous ne pouvez pas les arrêter.",
+                    "text": "On ne peut pas les empêcher.",
                     "type": "Negative"
                 },
                 {
@@ -2608,7 +2608,7 @@
         {
             "decoys": [
                 {
-                    "text": "Ça m\u2019énerve vraiment!",
+                    "text": "Ça m’énerve vraiment !",
                     "type": "Negative"
                 },
                 {
@@ -2636,7 +2636,7 @@
         {
             "decoys": [
                 {
-                    "text": "Ils m\u2019inspirent vraiment!",
+                    "text": "Ils m’inspirent vraiment !",
                     "type": "Positive"
                 },
                 {
@@ -2692,7 +2692,7 @@
         {
             "decoys": [
                 {
-                    "text": "Je pense que la plupart d\u2019entre eux sont ennuyeux.Hard pass.",
+                    "text": "Je pense que la plupart sont ennuyeux. Très peu pour moi.",
                     "Type": "Negative"
                 },
                 {
@@ -2720,7 +2720,7 @@
         {
             "decoys": [
                 {
-                    "text": "Draining the swamp.",
+                    "text": "Du pognon de dingue.",
                     "Type": "Negative"
                 },
                 {
@@ -2748,7 +2748,7 @@
         {
             "decoys": [
                 {
-                    "text": "Ils sont rusés!",
+                    "text": "Ils sont rusés !",
                     "type": "Negative"
                 },
                 {
@@ -2776,7 +2776,7 @@
         {
             "decoys": [
                 {
-                    "text": "Ouais c\u2019est vrai.",
+                    "text": "Ouais, c’est ça.",
                     "type": "Negative"
                 },
                 {
@@ -2804,7 +2804,7 @@
         {
             "decoys": [
                 {
-                    "text": "Tu dois essayer de nouvelles choses!",
+                    "text": "Il faut essayer de nouvelles choses !",
                     "type": "Negative"
                 },
                 {
@@ -2826,13 +2826,13 @@
             "id": 46417,
             "choices": [],
             "prompt": {
-                "text": "Quel conseil de rencontre donneriez-vous à une personne âgée ?"
+                "text": "Quel conseil de drague donneriez-vous à une personne âgée ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Ils sont timides et ringards.",
+                    "text": "Ils sont timides et un peu geeks.",
                     "type": "Negative"
                 },
                 {
@@ -2854,13 +2854,13 @@
             "id": 45196,
             "choices": [],
             "prompt": {
-                "text": "À quoi ressemble le joueur moyen de <i> World of Warcraft <\/i> ?"
+                "text": "À quoi ressemble le joueur moyen de <i>World of Warcraft</i> ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Oh,j\u2019aimerais bien avait de l\u2019argent liquide.",
+                    "text": "Oh, j’aimerais bien avoir de la monnaie.",
                     "type": "Negative"
                 },
                 {
@@ -2882,7 +2882,7 @@
             "id": 45617,
             "choices": [],
             "prompt": {
-                "text": "Quelle est votre réaction lorsque vous voyez un préposé aux toilettes ?"
+                "text": "Quelle est votre réaction quand il y a une dame pipi aux toilettes ?"
             }
         },
         {
@@ -2916,7 +2916,7 @@
         {
             "decoys": [
                 {
-                    "text": "Je ne peux pas manger assez d\u2019espadon!",
+                    "text": "Je pourrais manger de l’espadon à tous les repas !",
                     "type": "Negative"
                 },
                 {
@@ -2944,7 +2944,7 @@
         {
             "decoys": [
                 {
-                    "text": "Je suis d\u2019accord - il est là-bas!",
+                    "text": "Je suis d’accord : il est là, quelque part !",
                     "type": "Positive"
                 },
                 {
@@ -2972,7 +2972,7 @@
         {
             "decoys": [
                 {
-                    "text": "Parce qu\u2019ils sont terribles.",
+                    "text": "Parce qu’il est terrible.",
                     "Type": "Negative"
                 },
                 {
@@ -2994,7 +2994,7 @@
             "id": 46478,
             "choices": [],
             "prompt": {
-                "text": "Pourquoi tant de gens aiment Johnny Halliday ?"
+                "text": "Pourquoi tant de gens aiment Johnny Hallyday ?"
             }
         },
         {
@@ -3056,7 +3056,7 @@
         {
             "decoys": [
                 {
-                    "text": "C\u2019était très surprenant!",
+                    "text": "C’était très surprenant !",
                     "type": "Negative"
                 },
                 {
@@ -3134,13 +3134,13 @@
             "id": 46579,
             "choices": [],
             "prompt": {
-                "text": "Comment expliquez-vous votre rôle dans votre famille ?"
+                "text": "Comment expliqueriez-vous votre rôle dans votre famille ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Parce qu\u2019ils sont géniaux!",
+                    "text": "Parce qu’ils sont géniaux !",
                     "type": "Negative"
                 },
                 {
@@ -3196,7 +3196,7 @@
         {
             "decoys": [
                 {
-                    "text": "Vous avez entendu de bonnes blagues ces derniers temps?",
+                    "text": "Vous avez entendu de bonnes blagues ces derniers temps ?",
                     "Type": "Negative"
                 },
                 {
@@ -3224,7 +3224,7 @@
         {
             "decoys": [
                 {
-                    "text": "J\u2019ai fini d\u2019en discuter.",
+                    "text": "Le sujet est clos.",
                     "type": "Negative"
                 },
                 {
@@ -3280,7 +3280,7 @@
         {
             "decoys": [
                 {
-                    "text": "So cute!",
+                    "text": "Trop mignon !",
                     "type": "Negative"
                 },
                 {
@@ -3308,7 +3308,7 @@
         {
             "decoys": [
                 {
-                    "text": "Tout ce dont vous avez besoin,c\u2019est d\u2019amour.",
+                    "text": "Tout ce dont vous avez besoin, c’est d’amour.",
                     "type": "Negative"
                 },
                 {
@@ -3336,7 +3336,7 @@
         {
             "decoys": [
                 {
-                    "text": "Ils sont faux mais ils me font peur!",
+                    "text": "Ils n’existent pas mais ils me font peur !",
                     "type": "Negative"
                 },
                 {
@@ -3364,7 +3364,7 @@
         {
             "decoys": [
                 {
-                    "text": "Vous êtes mauvais dans votre travail!",
+                    "text": "Vous êtes mauvais dans votre travail !",
                     "type": "Negative"
                 },
                 {
@@ -3442,13 +3442,13 @@
             "id": 49258,
             "choices": [],
             "prompt": {
-                "text": "Comment vous sentez-vous des parents qui ne font pas vacciner leurs enfants ?"
+                "text": "Que pensez-vous des parents qui ne font pas vacciner leurs enfants ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Que diriez-vous de ce temps?",
+                    "text": "Sacré temps, hein ?",
                     "type": "Negative"
                 },
                 {
@@ -3470,13 +3470,13 @@
             "id": 46627,
             "choices": [],
             "prompt": {
-                "text": "Quelle est votre ligne de conversation privilégiée ?"
+                "text": "Que dites-vous pour faire la conversation ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Breakfast of Champions.",
+                    "text": "Parce que je le vaux bien.",
                     "type": "Negative"
                 },
                 {
@@ -3504,7 +3504,7 @@
         {
             "decoys": [
                 {
-                    "text": "Je dois être d\u2019accord avec vous.",
+                    "text": "Je suis obligé d’être d’accord avec vous.",
                     "type": "Negative"
                 },
                 {
@@ -3532,7 +3532,7 @@
         {
             "decoys": [
                 {
-                    "text": "Il surfait.",
+                    "text": "Il est surfait.",
                     "type": "Negative"
                 },
                 {
@@ -3560,7 +3560,7 @@
         {
             "decoys": [
                 {
-                    "text": "Il est si rêveur!",
+                    "text": "Il fait tellement rêver !",
                     "type": "Negative"
                 },
                 {
@@ -3582,13 +3582,13 @@
             "id": 48523,
             "choices": [],
             "prompt": {
-                "text": "Quelles sont vos réflexions sur le premier ministre actuel ?"
+                "text": "Que pensez-vous du Premier ministre actuel ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Noooooo !!!",
+                    "text": "Nooooon !!!",
                     "type": "Negative"
                 },
                 {
@@ -3616,7 +3616,7 @@
         {
             "decoys": [
                 {
-                    "text": "C\u2019est tout à fait naturel!",
+                    "text": "C’est tout à fait naturel !",
                     "type": "Negative"
                 },
                 {
@@ -3644,7 +3644,7 @@
         {
             "decoys": [
                 {
-                    "text": "Ils font ce qu\u2019il faut chose.",
+                    "text": "Ils ont bien raison.",
                     "type": "Negative"
                 },
                 {
@@ -3666,7 +3666,7 @@
             "id": 48537,
             "choices": [],
             "prompt": {
-                "text": "Que pensez-vous des gens qui annulent au dernier moment les soirées ?"
+                "text": "Que pensez-vous des gens qui annulent une soirée au dernier moment ?"
             }
         },
         {
@@ -3700,7 +3700,7 @@
         {
             "decoys": [
                 {
-                    "text": "Vous êtes une mauvaise personne!",
+                    "text": "Vous êtes une mauvaise personne !",
                     "Type": "Negative"
                 },
                 {
@@ -3728,7 +3728,7 @@
         {
             "decoys": [
                 {
-                    "text": "Je suis tout à fait d\u2019accord.",
+                    "text": "Je suis tout à fait pour.",
                     "type": "Negative"
                 },
                 {
@@ -3778,13 +3778,13 @@
             "id": 49262,
             "choices": [],
             "prompt": {
-                "text": "Pourquoi vous ressemblez à votre mère ?"
+                "text": "En quoi ressemblez-vous le plus à votre mère ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Ils sont un gaspillage!",
+                    "text": "C’est du gâchis !",
                     "type": "Negative"
                 },
                 {
@@ -3812,7 +3812,7 @@
         {
             "decoys": [
                 {
-                    "text": "Baby got back",
+                    "text": "La Danse des canards",
                     "type": "Negative"
                 },
                 {
@@ -3834,7 +3834,7 @@
             "id": 48499,
             "choices": [],
             "prompt": {
-                "text": "Quelle est la musique avec les pires paroles ?"
+                "text": "Quelle chanson a les pires paroles ?"
             }
         },
         {
@@ -3868,7 +3868,7 @@
         {
             "decoys": [
                 {
-                    "text": "Ils ont l\u2019air idiot.",
+                    "text": "Ça a l’air idiot.",
                     "type": "Negative"
                 },
                 {
@@ -3896,7 +3896,7 @@
         {
             "decoys": [
                 {
-                    "text": "Je suis d\u2019accord avec la plupart d\u2019entre eux.",
+                    "text": "Dans l’ensemble, ça me va.",
                     "Type": "Negative"
                 },
                 {
@@ -3924,7 +3924,7 @@
         {
             "decoys": [
                 {
-                    "text": "C\u2019est juste une excuse pour gagner de l\u2019argent",
+                    "text": "C’est juste une excuse pour faire de l’argent.",
                     "type": "Negative"
                 },
                 {
@@ -3952,7 +3952,7 @@
         {
             "decoys": [
                 {
-                    "text": "Cela augmente vraiment ma fréquence cardiaque !",
+                    "text": "Ça fait vraiment monter mon rythme cardiaque !",
                     "type": "Negative"
                 },
                 {
@@ -3980,7 +3980,7 @@
         {
             "decoys": [
                 {
-                    "text": "C\u2019est le choix de tout le monde, mais pas pour moi.",
+                    "text": "Chacun fait ce qu’il veut, mais pas pour moi.",
                     "type": "Negative"
                 },
                 {
@@ -4002,13 +4002,13 @@
             "id": 46766,
             "choices": [],
             "prompt": {
-                "text": "Quel est votre avis sur les gens portant de la fourure ?"
+                "text": "Quel est votre avis sur les gens qui portent de la fourrure ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Merde!",
+                    "text": "Merde !",
                     "type": "Negative"
                 },
                 {
@@ -4030,13 +4030,13 @@
             "id": 49252,
             "choices": [],
             "prompt": {
-                "text": "Quel est votre insulte préférée ?"
+                "text": "Quel est votre gros mot préféré ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Cela ressemble à un endroit vraiment cool.",
+                    "text": "Ça a l’air d’être un endroit vraiment cool.",
                     "type": "Negative"
                 },
                 {
@@ -4092,7 +4092,7 @@
         {
             "decoys": [
                 {
-                    "text": "Ouais,bébé.Ouais!",
+                    "text": "Ouais, bébé. Ouais !",
                     "Type": "Negative"
                 },
                 {
@@ -4120,7 +4120,7 @@
         {
             "decoys": [
                 {
-                    "text": "J\u2019adore les gens positifs!",
+                    "text": "J’adore les gens positifs !",
                     "Type": "Negative"
                 },
                 {
@@ -4170,13 +4170,13 @@
             "id": 48524,
             "choices": [],
             "prompt": {
-                "text": "Que pensez-vous des syndicats de travail ?"
+                "text": "Que pensez-vous des syndicats ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Inexistant!",
+                    "text": "Inexistante !",
                     "type": "Negative"
                 },
                 {
@@ -4198,13 +4198,13 @@
             "id": 49366,
             "choices": [],
             "prompt": {
-                "text": "Comment se déroule votre retraite ?"
+                "text": "Où en est votre épargne retraite ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Ai-je fait ça?",
+                    "text": "C’est moi qui ai fait ça ?",
                     "type": "Negative"
                 },
                 {
@@ -4232,7 +4232,7 @@
         {
             "decoys": [
                 {
-                    "text": "C\u2019est une grande amie!",
+                    "text": "C’est une super amie !",
                     "Type": "Negative"
                 },
                 {
@@ -4260,7 +4260,7 @@
         {
             "decoys": [
                 {
-                    "text": "Vous êtes une tête de merde.",
+                    "text": "Espèce de face de pet !",
                     "type": "Negative"
                 },
                 {
@@ -4288,7 +4288,7 @@
         {
             "decoys": [
                 {
-                    "text": "Alors que pensez-vous de la politique?",
+                    "text": "Alors, que pensez-vous de la politique ?",
                     "type": "Negative"
                 },
                 {
@@ -4310,13 +4310,13 @@
             "id": 46466,
             "choices": [],
             "prompt": {
-                "text": "Donnez une bonne question pour démarrer une conversation ?"
+                "text": "Donnez une bonne question pour démarrer une conversation."
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Je ne peux pas en avoir assez!",
+                    "text": "Je n’en ai jamais assez !",
                     "type": "Negative"
                 },
                 {
@@ -4344,7 +4344,7 @@
         {
             "decoys": [
                 {
-                    "text": "C\u2019est un feu chaud de benne à ordures.",
+                    "text": "C’est un vrai feu de poubelle.",
                     "type": "Negative"
                 },
                 {
@@ -4372,7 +4372,7 @@
         {
             "decoys": [
                 {
-                    "text": "Nous sommes mal compris.",
+                    "text": "Nous sommes incompris.",
                     "Type": "Negative"
                 },
                 {
@@ -4400,7 +4400,7 @@
         {
             "decoys": [
                 {
-                    "text": "Il est normal d\u2019échouer.",
+                    "text": "On a le droit d’échouer.",
                     "type": "Negative"
                 },
                 {
@@ -4422,7 +4422,7 @@
             "id": 43849,
             "choices": [],
             "prompt": {
-                "text": "Que diriez-vous à votre jeune moi ?"
+                "text": "Que diriez-vous à la personne que vous étiez plus jeune ?"
             }
         },
         {
@@ -4484,7 +4484,7 @@
         {
             "decoys": [
                 {
-                    "text": "Yasss Queen!",
+                    "text": "Ouiii, ma reine !",
                     "type": "Negative"
                 },
                 {
@@ -4512,7 +4512,7 @@
         {
             "decoys": [
                 {
-                    "text": "Ce n\u2019est pas vous,c\u2019est moi.",
+                    "text": "Ce n’est pas vous, c’est moi.",
                     "type": "Negative"
                 },
                 {
@@ -4534,13 +4534,13 @@
             "id": 46763,
             "choices": [],
             "prompt": {
-                "text": "Quelle est la bonne phrase à utiliser pour rompre doucement avec quelqu\u2019un ?"
+                "text": "Quelle est la bonne phrase pour rompre en douceur avec quelqu’un ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Je veux avoir vos bébés.",
+                    "text": "Je veux porter vos enfants.",
                     "Type": "Negative"
                 },
                 {
@@ -4562,7 +4562,7 @@
             "id": 49256,
             "choices": [],
             "prompt": {
-                "text": "Qu\u2019est-ce qui est vraiment effrayant à chuchoter à quelqu\u2019un ?"
+                "text": "Quelle est la chose la plus flippante à chuchoter à quelqu’un ?"
             }
         },
         {
@@ -4590,13 +4590,13 @@
             "id": 49364,
             "choices": [],
             "prompt": {
-                "text": "Comment votre facteur vous décrirait probablement ?"
+                "text": "Comment votre facteur vous décrirait-il ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Il ne me voit jamais!",
+                    "text": "Il ne me voit jamais !",
                     "type": "Negative"
                 },
                 {
@@ -4618,13 +4618,13 @@
             "id": 49365,
             "choices": [],
             "prompt": {
-                "text": "Comment votre médecin vous décrirait-il probablement ?"
+                "text": "Comment votre médecin vous décrirait-il ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "J\u2019espère que vous aimez me baiser!",
+                    "text": "J’espère que vous aimez me baiser !",
                     "type": "Negative"
                 },
                 {
@@ -4652,7 +4652,7 @@
         {
             "decoys": [
                 {
-                    "text": "Bon sang!",
+                    "text": "Bon sang !",
                     "Type": "Negative"
                 },
                 {
@@ -4674,7 +4674,7 @@
             "id": 46497,
             "choices": [],
             "prompt": {
-                "text": "Quelle phrase utilisez-vous lorsque vous êtes fou ?"
+                "text": "Quelle phrase utilisez-vous lorsque vous êtes en colère ?"
             }
         },
         {
@@ -4702,13 +4702,13 @@
             "id": 48540,
             "choices": [],
             "prompt": {
-                "text": "Que pensez-vous des saveurs utilisés dans les yaourts ?"
+                "text": "Que pensez-vous des parfums originaux de yaourts ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "C\u2019est un excellent exercice de consolidation d\u2019équipe ise!",
+                    "text": "C’est un excellent exercice pour souder une équipe !",
                     "type": "Negative"
                 },
                 {
@@ -4786,7 +4786,7 @@
             "id": 47162,
             "choices": [],
             "prompt": {
-                "text": "Quelle est votre opinion sur les aliments sans OGM ?"
+                "text": "Quelle est votre opinion sur les OGM ?"
             }
         },
         {
@@ -4814,13 +4814,13 @@
             "id": 46835,
             "choices": [],
             "prompt": {
-                "text": "Qu'y a t'il d'écrit dans un fortune cookie périmé ?"
+                "text": "Qu'y a-t-il d'écrit dans un fortune cookie périmé ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "C\u2019est bien de faire de temps en temps.",
+                    "text": "C’est bien de le faire de temps en temps.",
                     "Type": "Negative"
                 },
                 {
@@ -4842,13 +4842,13 @@
             "id": 48539,
             "choices": [],
             "prompt": {
-                "text": "Quel est votre avis sur les gens mangeant un petit-déjeuner lors du diner ?"
+                "text": "Que pensez-vous des gens qui prennent un petit-déjeuner au dîner ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Enfermez-la!",
+                    "text": "Travailler plus pour gagner plus !",
                     "type": "Negative"
                 },
                 {
@@ -4870,13 +4870,13 @@
             "id": 46745,
             "choices": [],
             "prompt": {
-                "text": "Donnez une phrase ou un slogan politique que vous êtes fatigué d\u2019entendre ?"
+                "text": "Quelle phrase ou quel slogan politique en avez-vous marre d’entendre ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Ils me donnent envie de vomir",
+                    "text": "Elles me donnent envie de vomir.",
                     "type": "Negative"
                 },
                 {
@@ -4898,13 +4898,13 @@
             "id": 44450,
             "choices": [],
             "prompt": {
-                "text": "Comment vous sentez-vous à propos des bananes vraiment mûres ?"
+                "text": "Que pensez-vous des bananes très mûres ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Veuillez arrêter!",
+                    "text": "Pitié, que ça s’arrête !",
                     "type": "Negative"
                 },
                 {
@@ -4932,7 +4932,7 @@
         {
             "decoys": [
                 {
-                    "text": "Je pourrais en écrire plus.",
+                    "text": "Je pourrais écrire plus souvent.",
                     "Type": "Negative"
                 },
                 {
@@ -4954,13 +4954,13 @@
             "id": 46489,
             "choices": [],
             "prompt": {
-                "text": "Comment pourriez-vous être mon meilleur ami ?"
+                "text": "Comment pourriez-vous être un meilleur ami ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Ça me remplit de joie!",
+                    "text": "Ça me remplit de joie !",
                     "type": "Negative"
                 },
                 {
@@ -5016,7 +5016,7 @@
         {
             "decoys": [
                 {
-                    "text": "J\u2019ai beaucoup à faire demain.",
+                    "text": "J’ai beaucoup de choses à faire demain.",
                     "type": "Negative"
                 },
                 {
@@ -5044,7 +5044,7 @@
         {
             "decoys": [
                 {
-                    "text": "Les enfants semblent vraiment les aimer.",
+                    "text": "Les enfants ont vraiment l’air de les aimer.",
                     "type": "Negative"
                 },
                 {
@@ -5066,13 +5066,13 @@
             "id": 47554,
             "choices": [],
             "prompt": {
-                "text": "Que pensez-vous des fidgets spinners ?"
+                "text": "Que pensez-vous des fidget spinners ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Sa musique m\u2019ennuie.",
+                    "text": "Sa musique m’agace.",
                     "type": "Negative"
                 },
                 {
@@ -5128,7 +5128,7 @@
         {
             "decoys": [
                 {
-                    "text": "Ohhh ouais.Papa aime.",
+                    "text": "Ohhh ouais. Papa aime ça.",
                     "Type": "Negative"
                 },
                 {
@@ -5150,13 +5150,13 @@
             "id": 43743,
             "choices": [],
             "prompt": {
-                "text": "Qu\u2019est-ce que vous vous murmurez à vous-même dans un bain à remous?"
+                "text": "Qu’est-ce que vous vous murmurez à vous-même dans un bain à remous ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Vous ne me connaissez pas!",
+                    "text": "Vous ne me connaissez pas !",
                     "type": "Negative"
                 },
                 {
@@ -5178,13 +5178,13 @@
             "id": 49363,
             "choices": [],
             "prompt": {
-                "text": "Quelque chose que vous aimeriez dire à vos amis ?"
+                "text": "Qu’aimeriez-vous dire à vos haters ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Comment tout goûte-t-il?",
+                    "text": "Tout se passe bien ?",
                     "type": "Negative"
                 },
                 {
@@ -5240,7 +5240,7 @@
         {
             "decoys": [
                 {
-                    "text": "J\u2019ai le béguin sur vous.",
+                    "text": "J’ai le béguin pour vous.",
                     "type": "Negative"
                 },
                 {
