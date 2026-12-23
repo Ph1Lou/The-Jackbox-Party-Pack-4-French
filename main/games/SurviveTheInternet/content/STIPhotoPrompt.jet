@@ -220,7 +220,7 @@
                 }
             ],
             "prompt": {
-                "text": "Quel sera le prochain événement que vous ferez ?"
+                "text": "Qu'allez-vous probablement faire en premier ?"
             }
         },
         {
@@ -405,7 +405,7 @@
                 }
             ],
             "prompt": {
-                "text": "Quel animal penses-tu pouvoir le mieux dessiner ?"
+                "text": "Quel animal pensez-vous pouvoir le mieux dessiner ?"
             }
         },
         {
@@ -623,7 +623,7 @@
                 },
                 {
                     "id": "Minivan",
-                    "text": "un mini-van"
+                    "text": "une voiture"
                 }
             ],
             "prompt": {
@@ -660,11 +660,11 @@
                 },
                 {
                     "id": "Steak",
-                    "text": "steak gratuit à vie"
+                    "text": "du steak gratuit à vie"
                 }
             ],
             "prompt": {
-                "text": "Que préférez-vous avoir ?"
+                "text": "Que préféreriez-vous gagner ?"
             }
         },
         {
@@ -693,7 +693,7 @@
             "choices": [
                 {
                     "id": "Minivan",
-                    "text": "l'achat de minivans"
+                    "text": "acheter des minivans"
                 },
                 {
                     "id": "AvocadoToast",
@@ -989,7 +989,7 @@
             "choices": [
                 {
                     "id": "Convertible",
-                    "text": "être pris en charge dans une décapotable"
+                    "text": "qu'on passe vous chercher en décapotable"
                 },
                 {
                     "id": "Museum",
@@ -1067,7 +1067,7 @@
                 },
                 {
                     "id": "Volleyball",
-                    "text": "un match volleyball "
+                    "text": "un match de volley"
                 }
             ],
             "prompt": {
@@ -1141,7 +1141,7 @@
                 },
                 {
                     "id": "Motorcycle",
-                    "text": "la conduite d'une moto"
+                    "text": "faire de la moto"
                 }
             ],
             "prompt": {
@@ -1256,7 +1256,7 @@
                 }
             ],
             "prompt": {
-                "text": "Lequel des deux préfèrerait-on avoir maintenant ?"
+                "text": "Que préféreriez-vous avoir, là, maintenant ?"
             }
         },
         {
@@ -1322,15 +1322,15 @@
             "choices": [
                 {
                     "id": "Puppies",
-                    "text": "chiots"
+                    "text": "des chiots"
                 },
                 {
                     "id": "Kittens",
-                    "text": "chatons"
+                    "text": "des chatons"
                 }
             ],
             "prompt": {
-                "text": "Quels sont ceux dont il est le plus facile de s'occuper ?"
+                "text": "De quoi est-il le plus facile de s'occuper ?"
             }
         },
         {
@@ -1692,15 +1692,15 @@
             "choices": [
                 {
                     "id": "Puppies",
-                    "text": "chiots"
+                    "text": "les chiots"
                 },
                 {
                     "id": "Kittens",
-                    "text": "chatons"
+                    "text": "les chatons"
                 }
             ],
             "prompt": {
-                "text": "Qu'est-ce qui est le plus surcôté ?"
+                "text": "Qu'est-ce qui est le plus surcoté ?"
             }
         },
         {
@@ -1729,7 +1729,7 @@
             "choices": [
                 {
                     "id": "Rainstorm",
-                    "text": "être pris dans une tempête de pluie"
+                    "text": "se faire surprendre par une averse"
                 },
                 {
                     "id": "Airplane",
@@ -1766,7 +1766,7 @@
             "choices": [
                 {
                     "id": "Convertible",
-                    "text": "un cabriolet"
+                    "text": "une décapotable"
                 },
                 {
                     "id": "Horse",
@@ -1774,7 +1774,7 @@
                 }
             ],
             "prompt": {
-                "text": "Qu'aimeriez-vous prendre dans un défilé ?"
+                "text": "Sur quoi aimeriez-vous défiler dans une parade ?"
             }
         },
         {
@@ -1881,7 +1881,7 @@
                 },
                 {
                     "id": "Rainstorm",
-                    "text": "être pris dans une tempête de pluie"
+                    "text": "se faire surprendre par une averse"
                 }
             ],
             "prompt": {
@@ -2099,11 +2099,11 @@
             "choices": [
                 {
                     "id": "Spider",
-                    "text": "araignées"
+                    "text": "des araignées"
                 },
                 {
                     "id": "Bat",
-                    "text": "chauves-souris"
+                    "text": "des chauves-souris"
                 }
             ],
             "prompt": {
@@ -2136,15 +2136,15 @@
             "choices": [
                 {
                     "id": "Suitcase",
-                    "text": "lors de la préparation d'un voyage"
+                    "text": "en faisant vos valises"
                 },
                 {
                     "id": "Gym",
-                    "text": "lors de la préparation pour aller à la salle de sport"
+                    "text": "en préparant votre sac de sport"
                 }
             ],
             "prompt": {
-                "text": "Quand êtes-vous le plus oublieux ?"
+                "text": "Quand êtes-vous le plus tête en l'air ?"
             }
         },
         {
@@ -2173,15 +2173,15 @@
             "choices": [
                 {
                     "id": "Basketball",
-                    "text": "basketball"
+                    "text": "le basketball"
                 },
                 {
                     "id": "Hockey",
-                    "text": "hockey"
+                    "text": "le hockey"
                 }
             ],
             "prompt": {
-                "text": "Quel jeu comprenez-vous le mieux ??"
+                "text": "Quel jeu comprenez-vous le mieux ?"
             }
         },
         {
@@ -2284,11 +2284,11 @@
             "choices": [
                 {
                     "id": "Baseball",
-                    "text": "baseball"
+                    "text": "le baseball"
                 },
                 {
                     "id": "Soccer",
-                    "text": "soccer"
+                    "text": "le football"
                 }
             ],
             "prompt": {
@@ -2321,11 +2321,11 @@
             "choices": [
                 {
                     "id": "Dolphin",
-                    "text": "Un dauphin"
+                    "text": "un dauphin"
                 },
                 {
                     "id": "Gyro",
-                    "text": "Un gyro"
+                    "text": "un gyros"
                 }
             ],
             "prompt": {
@@ -2358,7 +2358,7 @@
             "choices": [
                 {
                     "id": "BBQ",
-                    "text": "dans un barbecue"
+                    "text": "à un barbecue"
                 },
                 {
                     "id": "CoffeeShop",
@@ -2395,11 +2395,11 @@
             "choices": [
                 {
                     "id": "Museum",
-                    "text": "musées"
+                    "text": "dans les musées"
                 },
                 {
                     "id": "CoffeeShop",
-                    "text": "cafés"
+                    "text": "dans les cafés"
                 }
             ],
             "prompt": {
@@ -2440,7 +2440,7 @@
                 }
             ],
             "prompt": {
-                "text": "Quelle est la tendance photo la plus ennuyeuse ?"
+                "text": "Quelle est la tendance photo la plus agaçante ?"
             }
         },
         {
@@ -2469,11 +2469,11 @@
             "choices": [
                 {
                     "id": "Football",
-                    "text": "une partie de football"
+                    "text": "un match de football"
                 },
                 {
                     "id": "ConcertStage",
-                    "text": "un spectacle de rock"
+                    "text": "un concert de rock"
                 }
             ],
             "prompt": {
@@ -2506,15 +2506,15 @@
             "choices": [
                 {
                     "id": "Mountains",
-                    "text": "dans les montagnes"
+                    "text": "à la montagne"
                 },
                 {
                     "id": "Beach",
-                    "text": "sur la plage"
+                    "text": "à la plage"
                 }
             ],
             "prompt": {
-                "text": "Où écrirais-tu un poème ?"
+                "text": "Où écririez-vous le plus de poèmes ?"
             }
         },
         {
@@ -2695,7 +2695,7 @@
                 },
                 {
                     "id": "Motorcycle",
-                    "text": "un cyclomoteur"
+                    "text": "une moto"
                 }
             ],
             "prompt": {
@@ -3061,7 +3061,7 @@
             "choices": [
                 {
                     "id": "Chinese",
-                    "text": "dans un cookie fortune"
+                    "text": "dans un biscuit chinois"
                 },
                 {
                     "id": "Graduation",
@@ -3098,7 +3098,7 @@
             "choices": [
                 {
                     "id": "Graduation",
-                    "text": "remise de diplôme"
+                    "text": "la remise des diplômes"
                 },
                 {
                     "id": "Voting",
@@ -3106,7 +3106,7 @@
                 }
             ],
             "prompt": {
-                "text": "En ce qui concerne les checkpoints de vie, lequel est le plus important ?"
+                "text": "Quelle est la plus grande étape de la vie ?"
             }
         },
         {
@@ -3180,7 +3180,7 @@
                 }
             ],
             "prompt": {
-                "text": "Qu'est-ce qui vous tient le plus à cœur en ce moment ?"
+                "text": "Qu'est-ce qui vous tente le plus en ce moment ?"
             }
         },
         {
@@ -3209,15 +3209,15 @@
             "choices": [
                 {
                     "id": "Convertible",
-                    "text": "une voiture de sport"
+                    "text": "dans une voiture de sport"
                 },
                 {
                     "id": "Motel",
-                    "text": "une chambre d'hôtel bon marché"
+                    "text": "dans une chambre de motel bon marché"
                 }
             ],
             "prompt": {
-                "text": "Que préféreriez-vous voir chez vous pendant un mois ?"
+                "text": "Où préféreriez-vous vivre pendant un mois ?"
             }
         },
         {
@@ -3468,7 +3468,7 @@
             "choices": [
                 {
                     "id": "DMV",
-                    "text": "à l'Office des véhicules automobiles"
+                    "text": "à la préfecture"
                 },
                 {
                     "id": "Laundromat",
@@ -3505,15 +3505,15 @@
             "choices": [
                 {
                     "id": "Suitcase",
-                    "text": "lorsqu'il faut faire ses valises"
+                    "text": "faire vos valises"
                 },
                 {
                     "id": "Gym",
-                    "text": "lorsqu'il faut aller à la gym"
+                    "text": "aller à la gym"
                 }
             ],
             "prompt": {
-                "text": "Dans quel domaine êtes-vous le moins bon ?"
+                "text": "Pour quoi êtes-vous le moins doué ?"
             }
         },
         {
@@ -3579,11 +3579,11 @@
             "choices": [
                 {
                     "id": "ApplePicking",
-                    "text": "de la cueillette de pommes"
+                    "text": "cueillir des pommes"
                 },
                 {
                     "id": "Camping",
-                    "text": "du camping"
+                    "text": "camper"
                 }
             ],
             "prompt": {
@@ -3690,7 +3690,7 @@
             "choices": [
                 {
                     "id": "VR",
-                    "text": "une personne portant un casque de RV"
+                    "text": "quelqu'un avec un casque VR"
                 },
                 {
                     "id": "Segway",
@@ -3727,7 +3727,7 @@
             "choices": [
                 {
                     "id": "VR",
-                    "text": "un dispositif de VR"
+                    "text": "un casque VR"
                 },
                 {
                     "id": "Paris",
@@ -3735,7 +3735,7 @@
                 }
             ],
             "prompt": {
-                "text": "Pour lequel préférez-vous dépenser beaucoup d'argent ?"
+                "text": "Pour quoi préféreriez-vous dépenser beaucoup d'argent ?"
             }
         },
         {
@@ -3801,7 +3801,7 @@
             "choices": [
                 {
                     "id": "EngagementRing",
-                    "text": "un anneau de fian\u00e7ailles"
+                    "text": "une bague de fiançailles"
                 },
                 {
                     "id": "VR",
@@ -3838,15 +3838,15 @@
             "choices": [
                 {
                     "id": "Laundromat",
-                    "text": "Faire le linge"
+                    "text": "la lessive"
                 },
                 {
                     "id": "HomeRepair",
-                    "text": "Faire des réparations à la maison"
+                    "text": "des petites réparations à la maison"
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce qui est plus ennuyeux à faire?"
+                "text": "Qu'est-ce qui est le plus pénible à faire ?"
             }
         },
         {
@@ -3875,15 +3875,15 @@
             "choices": [
                 {
                     "id": "Park",
-                    "text": "Les parcs"
+                    "text": "les parcs"
                 },
                 {
                     "id": "Skyscraper",
-                    "text": "Les gratte-ciel"
+                    "text": "les gratte-ciel"
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce qui est le plus beau à New-York ?"
+                "text": "Qu'est-ce qui est le plus beau à New York ?"
             }
         },
         {
@@ -3957,7 +3957,7 @@
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce qui est le plus terrifiant ?"
+                "text": "Qu'est-ce qui est le plus terrifiant ?"
             }
         },
         {
@@ -3994,7 +3994,7 @@
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce qui est le plus mignon ?"
+                "text": "Qu'est-ce qui est le plus mignon ?"
             }
         },
         {
@@ -4068,7 +4068,7 @@
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce qu'est le pire quand vous habitez dans une grande ville ?"
+                "text": "Quel est le pire quand on habite dans une grande ville ?"
             }
         },
         {
@@ -4171,15 +4171,15 @@
             "choices": [
                 {
                     "id": "BabyAnnouncement",
-                    "text": "vous allez avoir un enfant"
+                    "text": "l'annonce d'une grossesse"
                 },
                 {
                     "id": "EngagementRing",
-                    "text": "vous allez vous marier"
+                    "text": "l'annonce de fiançailles"
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce qui est le plus excitant ?"
+                "text": "Qu'est-ce qui est le plus excitant ?"
             }
         },
         {
@@ -4216,7 +4216,7 @@
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce qui est le plus relaxant ?"
+                "text": "Qu'est-ce qui est le plus relaxant ?"
             }
         },
         {
@@ -4253,7 +4253,7 @@
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce qui est le plus dur à garder propre ?"
+                "text": "Qu'est-ce qui est le plus dur à garder propre ?"
             }
         },
         {
@@ -4290,7 +4290,7 @@
                 }
             ],
             "prompt": {
-                "text": "Quelle cuisine mangez vous le plus ?"
+                "text": "Quelle cuisine mangez-vous le plus ?"
             }
         },
         {
@@ -4364,7 +4364,7 @@
                 }
             ],
             "prompt": {
-                "text": "Quel animal préféreriez-vous étudier jusqu'au reste de votre vie ?"
+                "text": "Quel animal préféreriez-vous étudier pour le reste de votre vie ?"
             }
         },
         {
@@ -4393,15 +4393,15 @@
             "choices": [
                 {
                     "id": "Voting",
-                    "text": "voter"
+                    "text": "de voter"
                 },
                 {
                     "id": "HomeRepair",
-                    "text": "votre maison"
+                    "text": "de votre maison"
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce qui est le plus important pour vous ?"
+                "text": "De quoi êtes-vous le plus fier ?"
             }
         },
         {
@@ -4430,7 +4430,7 @@
             "choices": [
                 {
                     "id": "BathroomStall",
-                    "text": "dans la salle de bain"
+                    "text": "aux toilettes"
                 },
                 {
                     "id": "WritingDesk",
@@ -4467,7 +4467,7 @@
             "choices": [
                 {
                     "id": "ParkingTicket",
-                    "text": "prendre un ticket de parking"
+                    "text": "avoir une amende de stationnement"
                 },
                 {
                     "id": "BathroomStall",
@@ -4475,7 +4475,7 @@
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce qui vous énerve le plus ?"
+                "text": "Qu'est-ce qui vous énerve le plus ?"
             }
         },
         {
@@ -4512,7 +4512,7 @@
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce qui vous rend comme un enfant ?"
+                "text": "Qu'est-ce qui vous fait retomber en enfance ?"
             }
         },
         {
@@ -4582,11 +4582,11 @@
                 },
                 {
                     "id": "FeetOnBeach",
-                    "text": "des photos de pieds sur la plage"
+                    "text": "les photos de pieds sur la plage"
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce qui sera encore à la mode en 2040"
+                "text": "Qu'est-ce qui sera encore à la mode en 2040 ?"
             }
         },
         {
@@ -4615,15 +4615,15 @@
             "choices": [
                 {
                     "id": "Russia",
-                    "text": "Russie"
+                    "text": "la Russie"
                 },
                 {
                     "id": "Paris",
-                    "text": "France"
+                    "text": "la France"
                 }
             ],
             "prompt": {
-                "text": "Quel pays à l'histoire la plus intéressante ?"
+                "text": "Quel pays a l'histoire la plus intéressante ?"
             }
         },
         {
@@ -4652,15 +4652,15 @@
             "choices": [
                 {
                     "id": "MovieTheater",
-                    "text": "être seul dans une salle de cinéma"
+                    "text": "seul dans une salle de cinéma"
                 },
                 {
                     "id": "BathroomStall",
-                    "text": "être seul dans des toilettes publiques"
+                    "text": "seul dans des toilettes publiques"
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce qui vous fait sentir libre ?"
+                "text": "Où se sent-on le plus libre ?"
             }
         },
         {
@@ -4689,7 +4689,7 @@
             "choices": [
                 {
                     "id": "NewYorkCity",
-                    "text": "New York City"
+                    "text": "New York"
                 },
                 {
                     "id": "SanFrancisco",
@@ -4734,7 +4734,7 @@
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce qui est le plus terrifiant la première fois ?"
+                "text": "Qu'est-ce qui est le plus terrifiant la première fois ?"
             }
         },
         {
@@ -4800,15 +4800,15 @@
             "choices": [
                 {
                     "id": "Soccer",
-                    "text": "un match de football avec des enfants"
+                    "text": "un match de foot d'enfants"
                 },
                 {
                     "id": "BirthdayParty",
-                    "text": "une fête d'anniversaire pour un enfant"
+                    "text": "un anniversaire d'enfant"
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce qui vous semble le moins passionnant ?"
+                "text": "Qu'est-ce qui vous semble le moins passionnant ?"
             }
         },
         {
@@ -4841,11 +4841,11 @@
                 },
                 {
                     "id": "RomanticGetaway",
-                    "text": "les pétales de roses"
+                    "text": "des pétales de rose"
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce qui est le plus romantique ?"
+                "text": "Qu'est-ce qui est le plus romantique ?"
             }
         },
         {
@@ -4952,7 +4952,7 @@
                 },
                 {
                     "id": "Field",
-                    "text": "des champs de fleurs"
+                    "text": "dans un champ de fleurs"
                 }
             ],
             "prompt": {
@@ -4985,11 +4985,11 @@
             "choices": [
                 {
                     "id": "BabyAnnouncement",
-                    "text": "que vous allez avoir un nenfant"
+                    "text": "que vous attendez un enfant"
                 },
                 {
                     "id": "EngagementRing",
-                    "text": "que vous allez vous marier"
+                    "text": "que vous allez faire votre demande"
                 }
             ],
             "prompt": {
@@ -5067,7 +5067,7 @@
                 }
             ],
             "prompt": {
-                "text": "Comment décrirez-vous votre personnalité ?"
+                "text": "Comment décririez-vous votre personnalité ?"
             }
         },
         {
@@ -5104,7 +5104,7 @@
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce qui est le plus ennuyeux ?"
+                "text": "Qu'est-ce qui est le plus déprimant ?"
             }
         },
         {
@@ -5141,7 +5141,7 @@
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce qui sent meilleur ?"
+                "text": "Qu'est-ce qui sent le meilleur ?"
             }
         },
         {
@@ -5170,7 +5170,7 @@
             "choices": [
                 {
                     "id": "FeetOnBeach",
-                    "text": "votre pied sur la plage"
+                    "text": "vos pieds sur la plage"
                 },
                 {
                     "id": "Sunset",
@@ -5178,7 +5178,7 @@
                 }
             ],
             "prompt": {
-                "text": "Quel photo de vacances serez-vous le plus susceptible de prendre ?"
+                "text": "Quelle photo de vacances êtes-vous le plus susceptible de prendre ?"
             }
         },
         {
@@ -5207,15 +5207,15 @@
             "choices": [
                 {
                     "id": "Cabin",
-                    "text": "une cabane dans les bois"
+                    "text": "dans une cabane dans les bois"
                 },
                 {
                     "id": "Island",
-                    "text": "une île déserte"
+                    "text": "sur une île déserte"
                 }
             ],
             "prompt": {
-                "text": "Où voulez vous passer une semaine de vacances ?"
+                "text": "Où voulez-vous passer une semaine de vacances ?"
             }
         },
         {
@@ -5244,7 +5244,7 @@
             "choices": [
                 {
                     "id": "Bonfire",
-                    "text": "les feux de camps"
+                    "text": "les feux de camp"
                 },
                 {
                     "id": "HotDogs",
@@ -5289,7 +5289,7 @@
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce que vous préférez ?"
+                "text": "Que préférez-vous ?"
             }
         },
         {
@@ -5322,7 +5322,7 @@
                 },
                 {
                     "id": "Camping",
-                    "text": "un stage dans un camping"
+                    "text": "un camp scout"
                 }
             ],
             "prompt": {
@@ -5363,7 +5363,7 @@
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce que les vieux aiment le plus ?"
+                "text": "Qu'est-ce que les vieux aiment le plus ?"
             }
         },
         {
@@ -5437,7 +5437,7 @@
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce qui vous semble le plus fun ?"
+                "text": "Qu'est-ce qui vous semble le plus fun ?"
             }
         },
         {
@@ -5507,11 +5507,11 @@
                 },
                 {
                     "id": "Nascar",
-                    "text": "une course de voiture"
+                    "text": "une course de voitures"
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce qui est le plus excitant à regarder ?"
+                "text": "Qu'est-ce qui est le plus excitant à regarder ?"
             }
         },
         {
@@ -5651,7 +5651,7 @@
             "choices": [
                 {
                     "id": "Fireworks",
-                    "text": "lancer des feux d'artifices"
+                    "text": "lancer des feux d'artifice"
                 },
                 {
                     "id": "Ferret",
@@ -5659,7 +5659,7 @@
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce qui fait de vous un mauvais voisin ?"
+                "text": "Qu'est-ce qui fait de vous un mauvais voisin ?"
             }
         },
         {
@@ -5688,11 +5688,11 @@
             "choices": [
                 {
                     "id": "RomanticGetaway",
-                    "text": "faire une soirée romantique"
+                    "text": "partir en escapade romantique"
                 },
                 {
                     "id": "Dog",
-                    "text": "avoir un chien"
+                    "text": "prendre un chien"
                 }
             ],
             "prompt": {
@@ -5725,7 +5725,7 @@
             "choices": [
                 {
                     "id": "Wrestling",
-                    "text": "un lutteur"
+                    "text": "un catcheur"
                 },
                 {
                     "id": "Rollerblades",
@@ -5733,7 +5733,7 @@
                 }
             ],
             "prompt": {
-                "text": "Qui est le plus confiant ?"
+                "text": "Qui a le plus confiance en soi ?"
             }
         },
         {
@@ -5877,7 +5877,7 @@
                 },
                 {
                     "id": "Dentist",
-                    "text": "juste avant d'aller au dentiste"
+                    "text": "juste avant d'aller chez le dentiste"
                 }
             ],
             "prompt": {
@@ -5955,7 +5955,7 @@
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce qui est le plus ennuyant ?"
+                "text": "Qu'est-ce qui est le plus déprimant ?"
             }
         },
         {
@@ -6021,15 +6021,15 @@
             "choices": [
                 {
                     "id": "CondoInterior",
-                    "text": "un appartement en ville"
+                    "text": "dans un appartement en ville"
                 },
                 {
                     "id": "FarmHouse",
-                    "text": "une ferme"
+                    "text": "dans une ferme"
                 }
             ],
             "prompt": {
-                "text": "Où dormirez-vous le mieux ?"
+                "text": "Où dormiriez-vous le mieux ?"
             }
         },
         {
@@ -6058,11 +6058,11 @@
             "choices": [
                 {
                     "id": "Motel",
-                    "text": "un air-bnb"
+                    "text": "un motel quelconque"
                 },
                 {
                     "id": "RomanticGetaway",
-                    "text": "un hotel romantique"
+                    "text": "un hôtel romantique"
                 }
             ],
             "prompt": {
@@ -6099,11 +6099,11 @@
                 },
                 {
                     "id": "Parade",
-                    "text": "sur un char de parade"
+                    "text": "défiler sur un char de parade"
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce qui est dans votre liste de chose avant de mourir ?"
+                "text": "Que voulez-vous absolument faire avant de mourir ?"
             }
         },
         {
@@ -6136,7 +6136,7 @@
                 },
                 {
                     "id": "Dog",
-                    "text": "ramasser les crotes de son chien"
+                    "text": "ramasser les crottes de leur chien"
                 }
             ],
             "prompt": {
@@ -6169,15 +6169,15 @@
             "choices": [
                 {
                     "id": "Beach",
-                    "text": "sur la plage sans lunettes de soleil"
+                    "text": "être sur la plage sans crème solaire"
                 },
                 {
                     "id": "Rainstorm",
-                    "text": "sous une pluie battante, tout habillé"
+                    "text": "être sous une pluie battante, tout habillé"
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce qui serait le plus inconfortable ?"
+                "text": "Qu'est-ce qui serait le plus inconfortable ?"
             }
         },
         {
@@ -6243,15 +6243,15 @@
             "choices": [
                 {
                     "id": "Cat",
-                    "text": "un chat"
+                    "text": "en chat"
                 },
                 {
                     "id": "Moose",
-                    "text": "une souris"
+                    "text": "en élan"
                 }
             ],
             "prompt": {
-                "text": "Dans quoi voulez-vous être réincarnés ?"
+                "text": "En quoi préféreriez-vous être réincarné ?"
             }
         },
         {
@@ -6280,7 +6280,7 @@
             "choices": [
                 {
                     "id": "Yoga",
-                    "text": "un instructeur de yoga"
+                    "text": "un prof de yoga"
                 },
                 {
                     "id": "Cat",
@@ -6288,7 +6288,7 @@
                 }
             ],
             "prompt": {
-                "text": "Qui est le plus flexible ?"
+                "text": "Qui est le plus souple ?"
             }
         },
         {
@@ -6317,7 +6317,7 @@
             "choices": [
                 {
                     "id": "Moose",
-                    "text": "un souris"
+                    "text": "un élan"
                 },
                 {
                     "id": "Ferret",
@@ -6391,15 +6391,15 @@
             "choices": [
                 {
                     "id": "SemiTruck",
-                    "text": "un semi-remorque"
+                    "text": "en semi-remorque"
                 },
                 {
                     "id": "Gorilla",
-                    "text": "un gorille"
+                    "text": "en gorille"
                 }
             ],
             "prompt": {
-                "text": "Dans quoi un robot pourrait se réincarner ?"
+                "text": "En quoi serait-il le plus cool qu'un robot se transforme ?"
             }
         },
         {
@@ -6436,7 +6436,7 @@
                 }
             ],
             "prompt": {
-                "text": "D'où aurez vous la meilleure vue ?"
+                "text": "D'où auriez-vous la meilleure vue ?"
             }
         },
         {
@@ -6465,7 +6465,7 @@
             "choices": [
                 {
                     "id": "Dentist",
-                    "text": "aller au dentiste"
+                    "text": "aller chez le dentiste"
                 },
                 {
                     "id": "Airplane",
@@ -6473,7 +6473,7 @@
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce qui vous donne le plus d'anxiété ?"
+                "text": "Qu'est-ce qui vous donne le plus d'anxiété ?"
             }
         },
         {
@@ -6502,7 +6502,7 @@
             "choices": [
                 {
                     "id": "Elephant",
-                    "text": "un documentaire sur des éléphants"
+                    "text": "un documentaire sur les éléphants"
                 },
                 {
                     "id": "Wedding",
@@ -6510,7 +6510,7 @@
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce que vous préférez regarder ?"
+                "text": "Que préféreriez-vous regarder ?"
             }
         },
         {
@@ -6543,11 +6543,11 @@
                 },
                 {
                     "id": "SubwayCar",
-                    "text": "le départ d'un train"
+                    "text": "votre train"
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce qui est le plus compliqué à attraper ?"
+                "text": "Qu'est-ce qui est le plus compliqué à attraper ?"
             }
         },
         {
@@ -6654,11 +6654,11 @@
                 },
                 {
                     "id": "DMV",
-                    "text": "le commissariat"
+                    "text": "la préfecture"
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce que vous essayez d'éviter le plus ?"
+                "text": "Qu'essayez-vous le plus d'éviter ?"
             }
         },
         {
@@ -6687,15 +6687,15 @@
             "choices": [
                 {
                     "id": "Jungle",
-                    "text": "dans l'amazonie"
+                    "text": "en Amazonie"
                 },
                 {
                     "id": "Igloo",
-                    "text": "dans l'antarctique"
+                    "text": "en Antarctique"
                 }
             ],
             "prompt": {
-                "text": "Où survivras-tu le plus longtemps ?"
+                "text": "Où survivriez-vous le plus longtemps ?"
             }
         },
         {
@@ -6724,7 +6724,7 @@
             "choices": [
                 {
                     "id": "Barn",
-                    "text": "une ferme"
+                    "text": "une grange"
                 },
                 {
                     "id": "PickupTruck",
@@ -6732,7 +6732,7 @@
                 }
             ],
             "prompt": {
-                "text": "Quel est le meilleur refuge dans une apocalypse zombie ?"
+                "text": "Quel serait le meilleur refuge en cas d'apocalypse zombie ?"
             }
         },
         {
@@ -6769,7 +6769,7 @@
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce qui est le plus simple à faire ?"
+                "text": "Qu'est-ce qui est le plus simple à faire ?"
             }
         },
         {
@@ -6798,11 +6798,11 @@
             "choices": [
                 {
                     "id": "Desert",
-                    "text": "Se balader dans le désert"
+                    "text": "se balader dans le désert"
                 },
                 {
                     "id": "Kite",
-                    "text": "Faire voler un cerf-volant"
+                    "text": "faire voler un cerf-volant"
                 }
             ],
             "prompt": {
@@ -6839,7 +6839,7 @@
                 },
                 {
                     "id": "Nascar",
-                    "text": "à une course de voiture"
+                    "text": "à une course de voitures"
                 }
             ],
             "prompt": {
@@ -6872,15 +6872,15 @@
             "choices": [
                 {
                     "id": "MeatSkewer",
-                    "text": "des brochettes"
+                    "text": "les brochettes"
                 },
                 {
                     "id": "Gyro",
-                    "text": "des gyros"
+                    "text": "le gyros"
                 }
             ],
             "prompt": {
-                "text": "Quel plat grec est votre préféré ?"
+                "text": "Quel est votre plat grec préféré ?"
             }
         },
         {
@@ -6950,7 +6950,7 @@
                 },
                 {
                     "id": "Sailboat",
-                    "text": "partir sur un bateau"
+                    "text": "partir en voilier"
                 }
             ],
             "prompt": {
@@ -7020,11 +7020,11 @@
             "choices": [
                 {
                     "id": "Jeep",
-                    "text": "voiture utilitaire"
+                    "text": "un gros 4x4"
                 },
                 {
                     "id": "CompactCar",
-                    "text": "voiture consommant peu de carburant"
+                    "text": "une voiture qui consomme peu"
                 }
             ],
             "prompt": {
@@ -7065,7 +7065,7 @@
                 }
             ],
             "prompt": {
-                "text": "Quel est votre style préféré ?"
+                "text": "Qu'est-ce qui est plus votre style ?"
             }
         },
         {
@@ -7094,15 +7094,15 @@
             "choices": [
                 {
                     "id": "Mansion",
-                    "text": "une maison au milieu de rien"
+                    "text": "un manoir au milieu de nulle part"
                 },
                 {
                     "id": "NewYorkCity",
-                    "text": "un petit appartement dans New York City"
+                    "text": "un petit appartement à New York"
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce que vous préférez avoir ?"
+                "text": "Que préféreriez-vous avoir ?"
             }
         },
         {
@@ -7139,7 +7139,7 @@
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce qui est le plus dur ?"
+                "text": "Qu'est-ce qui est le plus dur ?"
             }
         },
         {
@@ -7176,7 +7176,7 @@
                 }
             ],
             "prompt": {
-                "text": "Qu'est ce que qu'est plus votre style ?"
+                "text": "Qu'est-ce qui est plus votre style ?"
             }
         },
         {
@@ -7205,11 +7205,11 @@
             "choices": [
                 {
                     "id": "Sailboat",
-                    "text": "un tour de bateau"
+                    "text": "un tour en bateau"
                 },
                 {
                     "id": "Segway",
-                    "text": "une visite en gyropode"
+                    "text": "un tour en gyropode"
                 }
             ],
             "prompt": {

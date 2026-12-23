@@ -4,7 +4,7 @@
         {
             "decoys": [
                 {
-                    "text": "Soft. Big. Bouncy.",
+                    "text": "Moelleux. Grand. Rebondissant.",
                     "type": "Negative"
                 },
                 {
@@ -82,13 +82,13 @@
             "id": 44409,
             "choices": [],
             "prompt": {
-                "text": "Rédigez un bref avis de la chemise que vous portez."
+                "text": "Rédigez un bref avis sur la chemise que vous portez."
             }
         },
         {
             "decoys": [
                 {
-                    "text": "C\u2019est assez irrégulier. J\u2019en ai besoin d\u2019un nouveau.",
+                    "text": "Elle est toute abîmée. Il m’en faut une nouvelle.",
                     "type": "Negative"
                 },
                 {
@@ -116,7 +116,7 @@
         {
             "decoys": [
                 {
-                    "text": "Charmant,petit et joli.",
+                    "text": "Charmant, petit et joli.",
                     "type": "Negative"
                 },
                 {
@@ -172,7 +172,7 @@
         {
             "decoys": [
                 {
-                    "text": "Vieux,confortable et beau.",
+                    "text": "Vieille, confortable et belle.",
                     "type": "Negative"
                 },
                 {
@@ -194,7 +194,7 @@
             "id": 44408,
             "choices": [],
             "prompt": {
-                "text": "Rédigez une critique de trois mots de votre enfance à la maison."
+                "text": "Rédigez une critique en trois mots de la maison de votre enfance."
             }
         },
         {
@@ -222,13 +222,13 @@
             "id": 47240,
             "choices": [],
             "prompt": {
-                "text": "Rédigez un bref avis de votre téléviseur."
+                "text": "Rédigez un bref avis sur votre téléviseur."
             }
         },
         {
             "decoys": [
                 {
-                    "text": "C\u2019est très puissant!",
+                    "text": "C’est très puissant !",
                     "type": "Negative"
                 },
                 {
@@ -250,7 +250,7 @@
             "id": 47171,
             "choices": [],
             "prompt": {
-                "text": "Rédigez un bref avis de votre micro-ondes."
+                "text": "Rédigez un bref avis sur votre micro-ondes."
             }
         },
         {
@@ -284,7 +284,7 @@
         {
             "decoys": [
                 {
-                    "text": "Il y avait un gorille heureux!",
+                    "text": "Il y avait un gorille heureux !",
                     "type": "Negative"
                 },
                 {
@@ -312,7 +312,7 @@
         {
             "decoys": [
                 {
-                    "text": "La plupart sont excellents,mais certains sont terribles.",
+                    "text": "La plupart sont excellents, mais certains sont terribles.",
                     "type": "Negative"
                 },
                 {
@@ -340,7 +340,7 @@
         {
             "decoys": [
                 {
-                    "text": "C\u2019était très bien écrit.Très convaincant.",
+                    "text": "C’était très bien écrit. Très convaincant.",
                     "type": "Negative"
                 },
                 {
@@ -396,7 +396,7 @@
         {
             "decoys": [
                 {
-                    "text": "Ils me font me sentir comme un petit enfant.",
+                    "text": "J’ai l’impression de redevenir un gamin.",
                     "type": "Negative"
                 },
                 {
@@ -418,13 +418,13 @@
             "id": 45070,
             "choices": [],
             "prompt": {
-                "text": "Rédigez un bref sur les piscines municipales."
+                "text": "Rédigez un bref avis sur les piscines municipales."
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Ça m\u2019a fait un look super sexy !",
+                    "text": "Ça m’a donné un look super sexy !",
                     "type": "Negative"
                 },
                 {
@@ -446,7 +446,7 @@
             "id": 45623,
             "choices": [],
             "prompt": {
-                "text": "Rédigez un bref avis de votre dernière coupe de cheveux."
+                "text": "Rédigez un bref avis sur votre dernière coupe de cheveux."
             }
         },
         {
@@ -474,13 +474,13 @@
             "id": 43995,
             "choices": [],
             "prompt": {
-                "text": "Rédigez un bref aperçu de vos dernières vacances."
+                "text": "Rédigez un bref avis sur vos dernières vacances."
             }
         },
         {
             "decoys": [
                 {
-                    "text": "J\u2019ai aimé mais malheureusement le chat l\u2019a déchiqueté.",
+                    "text": "Je l’aimais bien, mais malheureusement le chat l’a déchiqueté.",
                     "type": "Negative"
                 },
                 {
@@ -508,7 +508,7 @@
         {
             "decoys": [
                 {
-                    "text": "Il y avait beaucoup de mystère et de suspense. Je n\u2019ai pas pu le poser!",
+                    "text": "Il y avait beaucoup de mystère et de suspense. Impossible de le lâcher !",
                     "type": "Negative"
                 },
                 {
@@ -536,7 +536,7 @@
         {
             "decoys": [
                 {
-                    "text": "Il fait tout ce dont j\u2019ai besoin!",
+                    "text": "Il fait tout ce dont j’ai besoin !",
                     "type": "Negative"
                 },
                 {
@@ -558,13 +558,13 @@
             "id": 47241,
             "choices": [],
             "prompt": {
-                "text": "Rédigez un bref avis de votre téléphone."
+                "text": "Rédigez un bref avis sur votre téléphone."
             }
         },
         {
             "decoys": [
                 {
-                    "text": "C\u2019est un peu faible.J\u2019aurais aimé que ce soit plus fort!",
+                    "text": "C’est un peu faible. J’aurais aimé que ce soit plus fort !",
                     "type": "Negative"
                 },
                 {
@@ -586,7 +586,7 @@
             "id": 47239,
             "choices": [],
             "prompt": {
-                "text": "Rédigez un rapide avis de votre pomme de douche."
+                "text": "Rédigez un rapide avis sur votre pomme de douche."
             }
         },
         {
@@ -614,13 +614,13 @@
             "id": 47242,
             "choices": [],
             "prompt": {
-                "text": "Rédigez un rapide avis de votre ordinateur."
+                "text": "Rédigez un rapide avis sur votre ordinateur."
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Cela me rend bien trop hyper!",
+                    "text": "Ça m’excite beaucoup trop !",
                     "type": "Negative"
                 },
                 {
@@ -648,7 +648,7 @@
         {
             "decoys": [
                 {
-                    "text": "Vert,sain et délicieux.",
+                    "text": "Vert, sain et délicieux.",
                     "type": "Negative"
                 },
                 {
@@ -670,13 +670,13 @@
             "id": 48392,
             "choices": [],
             "prompt": {
-                "text": "Ecrivez une critique de trois mots sur la salade frisée."
+                "text": "Écrivez une critique en trois mots du chou kale."
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Carlos m\u2019a amené rapidement!",
+                    "text": "Carlos m’a déposé en un rien de temps !",
                     "type": "Negative"
                 },
                 {
@@ -698,13 +698,13 @@
             "id": 47131,
             "choices": [],
             "prompt": {
-                "text": "Rédigez un bref aperçu de votre dernier trajet en taxi."
+                "text": "Rédigez un bref avis sur votre dernier trajet en taxi."
             }
         },
         {
             "decoys": [
                 {
-                    "text": "So salty and awesome",
+                    "text": "C’est salé et c’est génial",
                     "type": "Positive"
                 },
                 {
@@ -760,7 +760,7 @@
         {
             "decoys": [
                 {
-                    "text": "C\u2019était horrible.Il y avait du papier toilette partout.",
+                    "text": "C’était horrible. Il y avait du papier toilette partout.",
                     "type": "Negative"
                 },
                 {
@@ -782,13 +782,13 @@
             "id": 48549,
             "choices": [],
             "prompt": {
-                "text": "Rédigez un bref aperçu des dernières toilettes publiques que vous avez utilisées."
+                "text": "Rédigez un bref avis sur les dernières toilettes publiques que vous avez utilisées."
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Ils s\u2019emmêlent toujours et cela me dérange.",
+                    "text": "Ils s’emmêlent tout le temps et ça m’énerve.",
                     "type": "Negative"
                 },
                 {
@@ -810,13 +810,13 @@
             "id": 48377,
             "choices": [],
             "prompt": {
-                "text": "Rédigez un bref avis de vos écouteurs."
+                "text": "Rédigez un bref avis sur vos écouteurs."
             }
         },
         {
             "decoys": [
                 {
-                    "text": "C\u2019est ok.J\u2019ai eu pire.",
+                    "text": "Ça va. J’ai connu pire.",
                     "type": "Negative"
                 },
                 {
@@ -844,7 +844,7 @@
         {
             "decoys": [
                 {
-                    "text": "Meh.Les œufs étaient un peu liquides.",
+                    "text": "Bof. Les oeufs étaient un peu baveux.",
                     "type": "Negative"
                 },
                 {
@@ -922,13 +922,13 @@
             "id": 48378,
             "choices": [],
             "prompt": {
-                "text": "Rédigez un bref avis des sous-vêtements que vous portez actuellement."
+                "text": "Rédigez un bref avis sur les sous-vêtements que vous portez actuellement."
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Ça va.Il ne sèche pas très rapidement.",
+                    "text": "Ça va. Il ne sèche pas très rapidement.",
                     "type": "Negative"
                 },
                 {
@@ -950,7 +950,7 @@
             "id": 48380,
             "choices": [],
             "prompt": {
-                "text": "Rédigez un bref avis de votre tapis de bain."
+                "text": "Rédigez un bref avis sur votre tapis de bain."
             }
         },
         {
@@ -1006,13 +1006,13 @@
             "id": 48381,
             "choices": [],
             "prompt": {
-                "text": "Rédigez un bref avis de votre réfrigérateur."
+                "text": "Rédigez un bref avis sur votre réfrigérateur."
             }
         },
         {
             "decoys": [
                 {
-                    "text": "C\u2019est toujours délicieux!",
+                    "text": "C’est toujours délicieux !",
                     "type": "Negative"
                 },
                 {
@@ -1040,7 +1040,7 @@
         {
             "decoys": [
                 {
-                    "text": "Ça me fait toujours caca.",
+                    "text": "Ça me donne toujours envie de faire caca.",
                     "type": "Negative"
                 },
                 {
@@ -1062,7 +1062,7 @@
             "id": 49270,
             "choices": [],
             "prompt": {
-                "text": "Écrivez un bref avis de O'Tacos."
+                "text": "Écrivez un bref avis sur O'Tacos."
             }
         },
         {
@@ -1090,7 +1090,7 @@
             "id": 48510,
             "choices": [],
             "prompt": {
-                "text": "À quoi ressemble votre trajet quotidien?"
+                "text": "À quoi ressemble votre trajet quotidien ?"
             }
         },
         {
@@ -1146,13 +1146,13 @@
             "id": 49266,
             "choices": [],
             "prompt": {
-                "text": "Quelle est votre opinion sur le thé vert?"
+                "text": "Quelle est votre opinion sur le thé vert ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Ne l\u2019utilisez jamais! JAMAIS!",
+                    "text": "Ne l’utilisez jamais ! JAMAIS !",
                     "type": "Negative"
                 },
                 {
@@ -1208,7 +1208,7 @@
         {
             "decoys": [
                 {
-                    "text": "Ils sont les meilleurs.",
+                    "text": "Ce sont les meilleurs.",
                     "type": "Negative"
                 },
                 {
@@ -1264,7 +1264,7 @@
         {
             "decoys": [
                 {
-                    "text": "C\u2019était humide et bâclé.",
+                    "text": "C’était humide et baveux.",
                     "type": "Negative"
                 },
                 {
@@ -1292,7 +1292,7 @@
         {
             "decoys": [
                 {
-                    "text": "C\u2019est vieux et soft.",
+                    "text": "Elle est vieille et douce.",
                     "type": "Negative"
                 },
                 {
@@ -1320,7 +1320,7 @@
         {
             "decoys": [
                 {
-                    "text": "Ils sont sales et vils.",
+                    "text": "C’est sale et ignoble.",
                     "type": "Negative"
                 },
                 {
@@ -1342,13 +1342,13 @@
             "id": 43985,
             "choices": [],
             "prompt": {
-                "text": "Comment décririez-vous une boîte de nuit typique?"
+                "text": "Comment décririez-vous une boîte de nuit typique ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Il a tout!",
+                    "text": "Il y a de tout !",
                     "type": "Negative"
                 },
                 {
@@ -1376,7 +1376,7 @@
         {
             "decoys": [
                 {
-                    "text": "Il y avait beaucoup de décorations soignées!",
+                    "text": "Il y avait plein de jolies décorations !",
                     "type": "Negative"
                 },
                 {
@@ -1398,7 +1398,7 @@
             "id": 48532,
             "choices": [],
             "prompt": {
-                "text": "Rédigez une critique sur le dernier hôtel / Airbnb où vous avez séjourné."
+                "text": "Rédigez une critique du dernier hôtel ou Airbnb où vous avez séjourné."
             }
         },
         {
@@ -1454,13 +1454,13 @@
             "id": 49268,
             "choices": [],
             "prompt": {
-                "text": "Décrivez brièvement votre dernier / actuel lieu de travail."
+                "text": "Décrivez brièvement votre lieu de travail actuel (ou le dernier)."
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Bref,amusant,épuisant",
+                    "text": "Bref, amusant, épuisant",
                     "type": "Negative"
                 },
                 {
@@ -1488,7 +1488,7 @@
         {
             "decoys": [
                 {
-                    "text": "C\u2019est difficile à assembler mais ça a l\u2019air cool!",
+                    "text": "C’est difficile à assembler mais ça a l’air cool !",
                     "type": "Negative"
                 },
                 {
@@ -1516,7 +1516,7 @@
         {
             "decoys": [
                 {
-                    "text": "Il atteint toujours l\u2019endroit.",
+                    "text": "Ça fait toujours du bien par où ça passe.",
                     "type": "Negative"
                 },
                 {
@@ -1572,19 +1572,19 @@
         {
             "decoys": [
                 {
-                    "text": "C\u2019est gentil de désordonné.",
+                    "text": "C’est un peu le bazar.",
                     "type": "Negative"
                 },
                 {
-                    "text": "C\u2019est un peu désordonné.",
+                    "text": "C’est un peu le bazar.",
                     "type": "Negative"
                 },
                 {
-                    "text": "C\u2019est un peu désordonné.",
+                    "text": "C’est un peu le bazar.",
                     "type": "Negative"
                 },
                 {
-                    "text": "C\u2019est un peu désordonné.",
+                    "text": "C’est un peu le bazar.",
                     "type": "Negative"
                 }
             ],
@@ -1594,13 +1594,13 @@
             "id": 43919,
             "choices": [],
             "prompt": {
-                "text": "Comment décririez-vous l\u2019état actuel de votre chambre?"
+                "text": "Comment décririez-vous l’état actuel de votre chambre ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Il y avait beaucoup de collations. C\u2019était amusant.",
+                    "text": "Il y avait plein de trucs à grignoter. C’était sympa.",
                     "type": "Negative"
                 },
                 {

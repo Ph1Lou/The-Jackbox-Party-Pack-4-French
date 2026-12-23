@@ -7,7 +7,7 @@
             "promptContentType":"STIPrompt",
             
             "responsePlaceholder" : null,
-            "twistPlaceholder" : "entre un titre de video",
+            "twistPlaceholder" : "entre un titre de vidéo",
                             
             "revealSpec":{
                 "revealLinkage":"STI_Video",
@@ -73,7 +73,7 @@
             "controllerTextSpec":{
                 "aboveBlackBox" : null,
                 "blackBox" : "<TargetResponse>",
-                "belowBlackBox" : "aurait l'air ridicule avec le hashtag:",
+                "belowBlackBox" : "aurait l'air ridicule avec le hashtag :",
                 "caret" : true
             },
             "controllerInputSpec":{
@@ -93,7 +93,7 @@
             "bgFrame":"NewsOutlet",
             
             "responsePlaceholder" : null,
-            "twistPlaceholder" : "entre un titre d'article dans le journal",
+            "twistPlaceholder" : "entre un titre d'article de journal",
             "prefix" : null,
             
             "revealSpec":{
@@ -105,7 +105,7 @@
                     { "path":"container.playerName.color",       "value":"ResponseAuthorName", "color":"ResponseAuthorColor" },
                     { "path":"container.comment",                "value":"Response", "numLines":2, "balance":"top", "censorable":true },
                     { "path":"container.twist",                  "value":"Twist", "numLines":2, "censorable":true },
-                    { "path":"container.dateAndTime",            "value":"CurrentDate(MA d, yyyy, th12:tm AMPM)" }
+                    { "path":"container.dateAndTime",            "value":"CurrentDate(d MA yyyy, th24:tm)" }
                 ],
                 "frames" : [
                     { "path" : "container.avatar",               "value":"ResponseAuthorColor" },
@@ -115,7 +115,7 @@
             "controllerTextSpec":{
                 "aboveBlackBox" : null,
                 "blackBox" : "<TargetResponse>",
-                "belowBlackBox" : "serait un commentaire horrible sous un article de journal intitulé:",
+                "belowBlackBox" : "serait un commentaire horrible sous un article de journal intitulé :",
                 "caret" : true
             },
             "controllerInputSpec":{
@@ -147,7 +147,7 @@
                     { "path":"container.playerName.color",       "value":"ResponseAuthorName", "color":"ResponseAuthorColor" },
                     { "path":"container.comment",                "value":"Response", "numLines":2, "balance":"top", "censorable":true },
                     { "path":"container.twist",                  "value":"Twist", "numLines":2, "censorable":true },
-                    { "path":"container.dateAndTime",            "value":"CurrentDate(MA d, yyyy, th12:tm AMPM)" }
+                    { "path":"container.dateAndTime",            "value":"CurrentDate(d MA yyyy, th24:tm)" }
                 ],
                 "frames" : [
                     { "path" : "container.avatar",               "value":"ResponseAuthorColor" }
@@ -156,7 +156,7 @@
             "controllerTextSpec":{
                 "aboveBlackBox" : null,
                 "blackBox" : "<TargetResponse>",
-                "belowBlackBox" : "serait une réponse ridicule à ce commentaire:",
+                "belowBlackBox" : "serait une réponse ridicule à ce commentaire :",
                 "caret" : true
             },
             "controllerInputSpec":{
@@ -188,7 +188,7 @@
                     { "path":"container.playerName.color",       "value":"ResponseAuthorName", "color":"ResponseAuthorColor" },
                     { "path":"container.comment",                "value":"Response", "numLines":2, "balance":"top", "censorable":true },
                     { "path":"container.twist",                  "value":"Twist", "numLines":3, "balance":"top", "censorable":true },
-                    { "path":"container.contribution.color",     "value":"[5000-99999]", "prefix":"$", "commaDelimited" : true, "color":"ResponseAuthorColor" },
+                    { "path":"container.contribution.color",     "value":"[5000-99999]", "suffix":" €", "commaDelimited" : true, "color":"ResponseAuthorColor" },
                     { "path":"container.supporters.color",       "value":"[100-9999]", "color":"ResponseAuthorColor" }
                 ],
                 "frames" : [
@@ -199,7 +199,7 @@
             "controllerTextSpec":{
                 "aboveBlackBox" : null,
                 "blackBox" : "<TargetResponse>",
-                "belowBlackBox" : "serait un commentaire débile sous une campagne de crowdfunding intitulée:",
+                "belowBlackBox" : "serait un commentaire débile sous une campagne de crowdfunding intitulée :",
                 "caret" : true
             },
             "controllerInputSpec":{
@@ -241,7 +241,7 @@
             "controllerTextSpec":{
                 "aboveBlackBox" : null,
                 "blackBox" : "<TargetResponse>",
-                "belowBlackBox" : "serait un avis ridicule sur un produit nommé:",
+                "belowBlackBox" : "serait un avis ridicule sur un produit nommé :",
                 "caret" : true
             },
             "controllerInputSpec":{
@@ -285,7 +285,7 @@
             "controllerTextSpec":{
                 "aboveBlackBox" : null,
                 "blackBox" : "<TargetResponse>",
-                "belowBlackBox" : "serait une réponse ridicule à cette question:",
+                "belowBlackBox" : "serait une réponse ridicule à cette question :",
                 "caret" : true
             },
             "controllerInputSpec":{
@@ -317,7 +317,7 @@
                     { "path":"container.playerName.color",       "value":"ResponseAuthorName", "color":"ResponseAuthorColor" },
                     { "path":"container.comment",                "value":"Response", "numLines":2, "balance":"top", "censorable":true },
                     { "path":"container.twist",                  "value":"Twist", "numLines":2, "censorable":true },
-                    { "path":"container.dateAndTime.tf",         "value":"CurrentDate(MA d, yyyy at th12:tm AMPM)" }
+                    { "path":"container.dateAndTime.tf",         "value":"CurrentDate(d MA yyyy à th24:tm)" }
                 ],
                 "frames" : [
                     { "path" : "container.avatar",               "value":"ResponseAuthorColor" },
@@ -327,7 +327,7 @@
             "controllerTextSpec":{
                 "aboveBlackBox" : null,
                 "blackBox" : "<TargetResponse>",
-                "belowBlackBox" : "serait un commentaire ridicule si la personne se trouvait à cet endroit:",
+                "belowBlackBox" : "serait un commentaire ridicule si la personne se trouvait à cet endroit :",
                 "caret" : true
             },
             "controllerInputSpec":{
@@ -342,7 +342,7 @@
         {
             "id":"Recommend",
             "name":"Recommend",
-            "url":"/recommendations",
+            "url":"/recommandations",
             "promptContentType":"STIJobPrompt",
             "bgFrame":"CheckInSite",
                 
@@ -368,7 +368,7 @@
             "controllerTextSpec":{
                 "aboveBlackBox" : null,
                 "blackBox" : "<TargetResponse>",
-                "belowBlackBox" : "serait une approbation ridicule pour cette personne:",
+                "belowBlackBox" : "serait une recommandation ridicule pour cette personne :",
                 
                 "caret" : true
             },

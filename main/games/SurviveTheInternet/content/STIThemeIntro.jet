@@ -9,8 +9,8 @@
         { 
             "id":"00000001", 
             "applicableThemes":["Video"], 
-            "responseText":"Pas si impressionant en vrai.",
-            "twistText":"Johnny Apprend A Faire du Vélo!" 
+            "responseText":"Pas si impressionnant en vrai.",
+            "twistText":"Johnny Apprend à Faire du Vélo !" 
         },
         { 
             "id":"00000002", 
@@ -21,8 +21,8 @@
         { 
             "id":"00000003", 
             "applicableThemes":["FriendFeed"], 
-            "responseText":"Y'a des Leclerc Sympas là-bas.",
-            "twistText":"Je pars à Rome!" 
+            "responseText":"Y'a des Leclerc sympas là-bas.",
+            "twistText":"Je pars à Rome !" 
         },
         { 
             "id":"00000004", 
@@ -33,7 +33,7 @@
         { 
             "id":"00000005", 
             "applicableThemes":["CrowdFund"], 
-            "responseText":"Y'a des choses qu'il vaut mieux de jamais voir.",
+            "responseText":"Y'a des choses qu'il vaut mieux ne jamais voir.",
             "twistText":"Aidez-moi à financer mon film" 
         },
         { 
@@ -51,8 +51,8 @@
         { 
             "id":"00000008", 
             "applicableThemes":["Forum"], 
-            "responseText":"Ils me dégoutent.",
-            "twistText":"Qu'est-ce que vous pensez des calins ?" 
+            "responseText":"Ils me dégoûtent.",
+            "twistText":"Qu'est-ce que vous pensez des câlins ?" 
         },
         { 
             "id":"00000009", 
@@ -93,7 +93,7 @@
         { 
             "id":"00000015", 
             "applicableThemes":["Video"], 
-            "responseText":"Trop jaloux!",
+            "responseText":"Trop jaloux !",
             "twistText":"Panda Qui Accouche" 
         },
         { 
@@ -111,7 +111,7 @@
         { 
             "id":"00000018", 
             "applicableThemes":["CrowdFund"], 
-            "responseText":"Je ne supporte pas les terroristes.",
+            "responseText":"Je ne soutiens pas les terroristes.",
             "twistText":"Un nouveau type de montre" 
         },
         { 
@@ -135,7 +135,7 @@
         { 
             "id":"00000022", 
             "applicableThemes":["Store"], 
-            "responseText":"J'aime pas des masses le gout.",
+            "responseText":"J'aime pas des masses le goût.",
             "twistText":"Savon à bulle" 
         },
         { 
@@ -153,14 +153,14 @@
         { 
             "id":"00000025", 
             "applicableThemes":["News"], 
-            "responseText":"Le gouvernment vous ment.",
+            "responseText":"Le gouvernement vous ment.",
             "twistText":"18 Façons de Cuisiner un Steak" 
         },
         { 
             "id":"00000026", 
             "applicableThemes":["Forum"], 
             "responseText":"La Salle de Bain",
-            "twistText":"Ou pleurez-vous le plus ?" 
+            "twistText":"Où pleurez-vous le plus ?" 
         },
         { 
             "id":"00000027", 
@@ -208,7 +208,7 @@
             "id":"00000034", 
             "applicableThemes":["Photo"], 
             "responseText":"",
-            "twistText":"Selfie!" 
+            "twistText":"Selfie !" 
         },
         { 
             "id":"00000035", 

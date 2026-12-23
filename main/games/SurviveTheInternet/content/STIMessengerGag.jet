@@ -12,7 +12,7 @@
                 },
                 { 
                     "from":"Max",
-                    "text":"Je ne peux pas répondre pour le Mamanent.",
+                    "text":"Je ne peux pas répondre pour le moment.",
                     "behavior":"send",
                     "timeTilNextMessage":1.0
                 },
@@ -56,7 +56,7 @@
         },
         {
             "id":"00000002",
-            "windowTitle":"Message from Pierre",
+            "windowTitle":"Message de Pierre",
             "messages":[
                 { 
                     "from":"Pierre",
@@ -102,13 +102,13 @@
                 },
                 { 
                     "from":"Dee23",
-                    "text":"rejoins moi sur lonelyvideogamesgirls.biz",
+                    "text":"rejoins-moi sur lonelyvideogamesgirls.biz",
                     "behavior":"receive",
                     "timeTilNextMessage":3.0
                 },
                 { 
                     "from":"Max",
-                    "text":"Ok je te rejoindrais plus tard ! Salut...",
+                    "text":"Ok je te rejoindrai plus tard ! Salut...",
                     "behavior":"send",
                     "timeTilNextMessage":3.0
                 }
@@ -156,7 +156,7 @@
                 },
                 { 
                     "from":"Max",
-                    "text":"Non je viendrais pas aider papa",
+                    "text":"Non je viendrai pas aider papa",
                     "behavior":"send",
                     "timeTilNextMessage":1.0
                 },
@@ -456,7 +456,7 @@
                 },
                 { 
                     "from":"Max",
-                    "text":"Je sais que c'est toi qui me parle.",
+                    "text":"Je sais que c'est toi qui me parles.",
                     "behavior":"send",
                     "timeTilNextMessage":3.0
                 },
@@ -618,7 +618,7 @@
             "messages":[
                 { 
                     "from":"Pierre",
-                    "text":"Sarah m'a demandési tu vivais à la salle de sport !",
+                    "text":"Sarah m'a demandé si tu vivais à la salle de sport !",
                     "behavior":"on",
                     "timeTilNextMessage":0.5
                 },
@@ -678,7 +678,7 @@
             "messages":[
                 { 
                     "from":"Dee23",
-                    "text":"hey rejoins moi nn <3 ? lonelyvideogamegirls.biz",
+                    "text":"hey rejoins-moi nn <3 ? lonelyvideogamegirls.biz",
                     "behavior":"on",
                     "timeTilNextMessage":0.5
                 },
@@ -690,7 +690,7 @@
                 },
                 { 
                     "from":"Dee23",
-                    "text":"Mmmhhh sexy. Vas-y dis moi ce que tu lis ;)",
+                    "text":"Mmmhhh sexy. Vas-y dis-moi ce que tu lis ;)",
                     "behavior":"receive",
                     "timeTilNextMessage":3.0
                 },
@@ -726,7 +726,7 @@
                 },
                 { 
                     "from":"Pierre",
-                    "text":"Je ne me cosplay pas en Todd si t'es pas en Peach ok ?!",
+                    "text":"Je ne me cosplay pas en Toad si t'es pas en Peach ok ?!",
                     "behavior":"receive",
                     "timeTilNextMessage":3.0
                 }
@@ -750,7 +750,7 @@
                 },
                 { 
                     "from":"Maman",
-                    "text":"Alors c'est à qui que j'ai donné 1 000€ ?",
+                    "text":"Alors c'est à qui que j'ai donné 1 000 € ?",
                     "behavior":"receive",
                     "timeTilNextMessage":3.0
                 }
@@ -774,7 +774,7 @@
                 },
                 { 
                     "from":"Maman",
-                    "text":"Il m'a trouvé dans la cuisine, et m'a troué jusqu'à la racine.",
+                    "text":"Il m'a trouvée dans la cuisine, trempée jusqu'aux os par la pluie.",
                     "behavior":"receive",
                     "timeTilNextMessage":3.0
                 }
@@ -828,7 +828,7 @@
                 },
                 { 
                     "from":"Maman",
-                    "text":"C'était pas un jeu ! C'était ma chanson préféré !",
+                    "text":"C'était pas un jeu ! C'était ma chanson préférée !",
                     "behavior":"receive",
                     "timeTilNextMessage":3.0
                 }
@@ -852,7 +852,7 @@
                 },
                 { 
                     "from":"Pierre",
-                    "text":"Pourquoi on a bu autant M. Pibbs...",
+                    "text":"Pourquoi on a bu autant de M. Pibbs...",
                     "behavior":"receive",
                     "timeTilNextMessage":3.0
                 }

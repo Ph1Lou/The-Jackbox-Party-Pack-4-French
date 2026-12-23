@@ -10,7 +10,7 @@
             "skipResponse":true,
             
             "responsePlaceholder" : null,
-            "twistPlaceholder" : "entrez quelque chose",
+            "twistPlaceholder" : "entre une légende",
             "prefix" : null,
             
             "revealSpec":{
@@ -33,7 +33,7 @@
             "controllerTextSpec":{
                 "aboveBlackBox" : "<TargetPhotoChoiceImage>",
                 "blackBox" : null,
-                "belowBlackBox" :  "<TargetName> aurait l'air bizarre s'il postait cette image avec la description :",
+                "belowBlackBox" :  "<TargetName> aurait l'air ridicule en postant cette image avec la légende :",
                 "caret" : true
             },
             "controllerInputSpec":{

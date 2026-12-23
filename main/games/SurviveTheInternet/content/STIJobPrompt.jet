@@ -82,7 +82,7 @@
             "id": 46624,
             "choices": [],
             "prompt": {
-                "text": "Décrivez brièvement votre premier partenaire romantique."
+                "text": "Décrivez brièvement votre premier amour."
             }
         },
         {
@@ -110,13 +110,13 @@
             "id": 46622,
             "choices": [],
             "prompt": {
-                "text": "Décrivez brièvement votre ennemi."
+                "text": "Décrivez brièvement votre ennemi juré."
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Il s\u2019amuse beaucoup et rigole bien !",
+                    "text": "Il est très marrant et il a un rire génial !",
                     "Type": "Negative"
                 },
                 {
@@ -200,7 +200,7 @@
         {
             "decoys": [
                 {
-                    "text": "Elle était jolie, gentille et drole.",
+                    "text": "Elle était jolie, gentille et drôle.",
                     "type": "Negative"
                 },
                 {
@@ -256,7 +256,7 @@
         {
             "decoys": [
                 {
-                    "text": "C\u2019est une jolie vieille femme.",
+                    "text": "C’est une vieille dame adorable.",
                     "Type": "Negative"
                 },
                 {
@@ -306,13 +306,13 @@
             "id": 47431,
             "choices": [],
             "prompt": {
-                "text": "Quels attributs tous les bons leaders ont-ils ?"
+                "text": "Quelles sont les qualités d’un bon leader ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Il apporte de la joie à des millions de personnes!",
+                    "text": "Il apporte de la joie à des millions de personnes !",
                     "type": "Negative"
                 },
                 {
@@ -424,7 +424,7 @@
         {
             "decoys": [
                 {
-                    "text": "Elle était si gentille et vraiment écoutée",
+                    "text": "Elle était si gentille et vraiment à l’écoute.",
                     "type": "Positive"
                 },
                 {
@@ -474,13 +474,13 @@
             "id": 47740,
             "choices": [],
             "prompt": {
-                "text": "Décrivez brièvement la dernière personne pour qui vous avez eu une attirance."
+                "text": "Décrivez brièvement la dernière personne pour qui vous avez craqué."
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Quelqu\u2019un qui est honnête et me regarde dans les yeux.",
+                    "text": "Quelqu’un d’honnête qui me regarde dans les yeux.",
                     "Type": "Negative"
                 },
                 {
@@ -502,7 +502,7 @@
             "id": 47745,
             "choices": [],
             "prompt": {
-                "text": "Décrivez votre mécanicien parfait"
+                "text": "Décrivez votre mécanicien idéal."
             }
         },
         {
@@ -536,7 +536,7 @@
         {
             "decoys": [
                 {
-                    "text": "Une personnalité maussade et une belle mine couvante",
+                    "text": "Un côté ténébreux et un charme ravageur",
                     "type": "Positive"
                 },
                 {
@@ -586,13 +586,13 @@
             "id": 47765,
             "choices": [],
             "prompt": {
-                "text": "Comment décririez-vous brièvement Peter Pan?"
+                "text": "Comment décririez-vous brièvement Peter Pan ?"
             }
         },
         {
             "decoys": [
                 {
-                    "text": "Il a des lunettes et est un sorcier.",
+                    "text": "Il a des lunettes et c’est un sorcier.",
                     "type": "Negative"
                 },
                 {
@@ -620,7 +620,7 @@
         {
             "decoys": [
                 {
-                    "text": "Il est beau, intelligent et un tueur.",
+                    "text": "Il est beau, intelligent, et c’est un tueur.",
                     "type": "Negative"
                 },
                 {
@@ -642,7 +642,7 @@
             "id": 47768,
             "choices": [],
             "prompt": {
-                "text": "Comment décririez-vous James Bond à un extraterrestre?"
+                "text": "Comment décririez-vous James Bond à un extraterrestre ?"
             }
         },
         {
@@ -726,7 +726,7 @@
             "id": 48493,
             "choices": [],
             "prompt": {
-                "text": "Quel est le meilleur attribut de Super Nanny ?"
+                "text": "Quelle est la plus grande qualité de Super Nanny ?"
             }
         },
         {
@@ -760,7 +760,7 @@
         {
             "decoys": [
                 {
-                    "text": "Quelqu\u2019un qui est intelligent et a de bonnes mains.",
+                    "text": "Quelqu’un d’intelligent et habile de ses mains.",
                     "type": "Negative"
                 },
                 {
@@ -816,7 +816,7 @@
         {
             "decoys": [
                 {
-                    "text": "Quelqu\u2019un qui est juste et courageux.",
+                    "text": "Quelqu’un de juste et courageux.",
                     "Type": "Negative"
                 },
                 {
@@ -838,7 +838,7 @@
             "id": 48543,
             "choices": [],
             "prompt": {
-                "text": "Quels sont les attributs d\u2019un grand policier?"
+                "text": "Quelles sont les qualités d’un grand policier ?"
             }
         },
         {
@@ -900,7 +900,7 @@
         {
             "decoys": [
                 {
-                    "text": "Elle est très intelligente et une grande écrivaine.",
+                    "text": "Elle est très intelligente et c’est une grande écrivaine.",
                     "type": "Negative"
                 },
                 {
@@ -984,7 +984,7 @@
         {
             "decoys": [
                 {
-                    "text": "Quelqu\u2019un qui est fort,rapide et courageux.",
+                    "text": "Quelqu’un de fort, rapide et courageux.",
                     "Type": "Negative"
                 },
                 {
@@ -1012,7 +1012,7 @@
         {
             "decoys": [
                 {
-                    "text": "quiet,timy,smart",
+                    "text": "discret, timide, intelligent",
                     "type": "Negative"
                 },
                 {
@@ -1034,13 +1034,13 @@
             "id": 44965,
             "choices": [],
             "prompt": {
-                "text": "Décrivez un introverti brièvement."
+                "text": "Décrivez un introverti en trois adjectifs."
             }
         },
         {
             "decoys": [
                 {
-                    "text": "sortant, amical, amusant",
+                    "text": "sociable, amical, amusant",
                     "type": "Negative"
                 },
                 {
@@ -1062,7 +1062,7 @@
             "id": 49248,
             "choices": [],
             "prompt": {
-                "text": "Décrivez un extraverti brièvement."
+                "text": "Décrivez un extraverti en trois adjectifs."
             }
         }
     ]
