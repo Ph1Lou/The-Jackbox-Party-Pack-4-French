@@ -8,7 +8,7 @@ Ce repository contient les traductions de la communauté française pour le jeu 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
 | Fibbage 3 | ❌ | ❌ | ❌ | ❌ | |
 | Survive The Internet  | ✅ | ✅ | ❌ | ✅ (IA) | Félcon | 
-| Monster Seeking Monster  | ✅ | ✅ | ✅ | ❌ | fizzrocks et [Alexis](https://github.com/AlexisL61) |
+| Monster Seeking Monster  | ✅ | ✅ | ✅ | ✅ (IA) | fizzrocks et [Alexis](https://github.com/AlexisL61) |
 | Bracketeering | ✅ | ✅ | ✅ | ❌ | the_sign_painter |
 | Civic Doodle | ❌ | ❌ | ❌ | ❌ | |
 
