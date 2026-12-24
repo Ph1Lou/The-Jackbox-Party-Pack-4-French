@@ -1,0 +1,72 @@
+{
+    "table":{
+    "en": {
+        "LANGUAGE_NAME": "English",
+        "LANGUAGE": "Language",
+        "INTERNET_CONNECTED": "On vient de trouver Internet.",
+        "INTERNET_DISCONNECTED": "Désolé, impossible de se connecter aux serveurs de Jackbox Games.<br />Vérifiez que votre connexion Internet fonctionne correctement.",
+        "ROOM_DESTROYED": "Désolé, une erreur réseau s’est produite et votre salon a été détruit.<br />Vérifiez que votre connexion Internet fonctionne correctement.",
+        "SOCKET_DISCONNECTED": "Désolé, la connexion aux serveurs de Jackbox Games a été perdue.",
+        "TIMEOUT": "Désolé, impossible de se connecter aux serveurs de Jackbox Games.<br />Vérifiez que votre connexion Internet fonctionne correctement.",
+        "USER_DISCONNECT": "Désolé, le serveur vous a déconnecté. Veuillez réessayer.",
+        "LOST_LICENSE": "Désolé, la licence de ce contenu a été perdue !",
+        "STEAM_ERROR": "Désolé, impossible de valider votre licence Steam.",
+        "TWITCH_PRIME_ERROR": "Désolé, impossible de valider votre licence Twitch.",
+        "LOST_DLC": "Désolé, la licence de votre DLC est introuvable. Retour au menu...",
+        "CLOSE": "Fermer",
+        "QUIT": "Quitter",
+        "BACK": "Retour",
+        "MENU_GAME_NAME_1": "Fibbage 3",
+        "MENU_GAME_NAME_2": "Survive the Internet",
+        "MENU_GAME_NAME_3": "Monster Seeking Monster",
+        "MENU_GAME_NAME_4": "Bracketeering",
+        "MENU_GAME_NAME_5": "Civic Doodle",
+        "MENU_GAME_NAME_DISABLED": "??????????",
+        "MENU_DLC": "DLC",
+        "MENU_SETTINGS": "Paramètres",
+        "MENU_HOW_TO": "AIDE",
+        "BADGE_TITLE_PLAYERS": "JOUEURS",
+        "BADGE_TITLE_FAMILY_MODE": "FAMILIAL",
+        "BADGE_TITLE_AUDIENCE": "PUBLIC",
+        "BADGE_SUB_PLAYERS": "SUR TÉLÉPHONE/TABLETTE",
+        "BADGE_SUB_FAMILY_MODE": "EN OPTION",
+        "BADGE_SUB_AUDIENCE": "SPECTATEURS BIENVENUS",
+        "INFO_DESCRIPTION_GAME_1": "Bluffez dans des questions inédites et dans le tout nouveau mode « Fibbage : Assez parlé de moi ». Devinez les secrets insolites des autres joueurs !",
+        "INFO_DESCRIPTION_GAME_2": "Connectez-vous et accrochez-vous ! C’est la survie du plus drôle : sortez les propos de vos amis de leur contexte sur tout le Web.",
+        "INFO_DESCRIPTION_GAME_3": "Un jeu de rencards où l’on envoie des messages drôles en cachant ses pouvoirs de monstre. Exactement comme dans la vraie vie !",
+        "INFO_DESCRIPTION_GAME_4": "Le tournoi des débats absurdes ! « Quel légume Alain Chabat devrait-il doubler dans un film ? » Pariez sur la réponse qui l’emportera.",
+        "INFO_DESCRIPTION_GAME_5": "On vous a engagés pour peindre des fresques dans tout Doodle Valley. À qui fera les meilleurs ajouts pour « embellir » la ville !",
+        "INFO_DESCRIPTION_GAME_DISABLED": "??? ??????? ???? ? ????????? ????? ??????? ??????-???? ????.",
+        "SETTINGS_TITLE": "PARAMÈTRES",
+        "SETTINGS_FULL_SCREEN": "Plein écran",
+        "SETTINGS_VOLUME": "Volume",
+        "SETTINGS_FULL_SCREEN_DESCRIPTION": "OUI affiche le jeu en plein écran.",
+        "SETTINGS_VOLUME_DESCRIPTION": "Réglez le jeu plus FORT ou plus DOUX.",
+        "SETTINGS_TOGGLE_ON": "OUI",
+        "SETTINGS_TOGGLE_OFF": "NON",
+        "HELP_TITLE": "AIDE",
+        "HELP_LINE_1": "Choisissez un jeu et lancez-le avec une manette ou le clavier.",
+        "HELP_LINE_2": "Une fois dans le salon du jeu, sortez votre téléphone, votre tablette ou votre ordinateur.",
+        "HELP_LINE_3": "Allez sur jackbox.tv avec votre appareil.",
+        "HELP_LINE_4": "Entrez le code à 4 lettres affiché sur l’écran.",
+        "HELP_LINE_5": "Entrez votre nom de joueur.",
+        "HELP_LINE_6": "Le premier joueur connecté (le VIP) lance la partie<br />depuis son appareil quand tout le monde est prêt."
+    },
+    "fr": {
+        "LANGUAGE_NAME": "Français",
+        "LANGUAGE": "Langue"
+    },
+    "it": {
+        "LANGUAGE_NAME": "Italiano",
+        "LANGUAGE": "Lingua"
+    },
+    "de": {
+        "LANGUAGE_NAME": "Deutsche",
+        "LANGUAGE": "Sprache"
+    },
+    "es": {
+        "LANGUAGE_NAME": "Español",
+        "LANGUAGE": "idioma"
+    }
+}
+}

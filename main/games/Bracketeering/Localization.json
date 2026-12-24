@@ -4,27 +4,27 @@
 
     "en": {
 
-        "LANGUAGE_NAME": "Anglais",
+        "LANGUAGE_NAME": "Français",
 
         "LANGUAGE": "Langue",
 
-        "INTERNET_CONNECTED": "Nous avnos réussi à nous connecter à internet.",
+        "INTERNET_CONNECTED": "Nous venons de trouver Internet.",
 
-        "INTERNET_DISCONNECTED": "Nous sommes désolés, il semble que nous ne pouvons pas nous connecter aux serveurs jackbox.<br />Veuillez vérifier que vous soyez connectés à internet et qu'il fonctionne.",
+        "INTERNET_DISCONNECTED": "Désolé, impossible de se connecter aux serveurs de Jackbox Games.<br />Veuillez vérifier que votre connexion Internet fonctionne correctement.",
 
-        "ROOM_DESTROYED": "Désolé, une erreur internet s'est déclenchée Et votre salle a été détruite.<br />Veuillez vérifier que vous soyez connectés à internet et qu'il fonctionne.",
+        "ROOM_DESTROYED": "Désolé, une erreur réseau s'est produite et votre salle a été détruite.<br />Veuillez vérifier que votre connexion Internet fonctionne correctement.",
 
-        "SOCKET_DISCONNECTED ": "Désolé, nous avnos perdu votre connexion aux serveurs de jeu Jackbox Games.",
+        "SOCKET_DISCONNECTED ": "Désolé, nous avons perdu votre connexion aux serveurs de Jackbox Games.",
 
-        "TIMEOUT": "Désolé, la connexion aux serveurs jackbox a cessé de fonctionner..<br />Veuillez vérifier que vous soyez connectés à internet et qu'il fonctionne.",
+        "TIMEOUT": "Désolé, impossible de se connecter aux serveurs de Jackbox Games.<br />Veuillez vérifier que votre connexion Internet fonctionne correctement.",
 
-        "USER_DISCONNECT": "Désolé, le serveur vous a déconnecté. Veuillez rééssayer..",
+        "USER_DISCONNECT": "Désolé, le serveur vous a déconnecté. Veuillez réessayer.",
 
         "LOST_LICENSE": "Désolé, nous avons perdu la licence pour ce contenu !",
 
-        "STEAM_ERROR": "Désolé, nous ne pouvons pas valider votre licence steam.",
+        "STEAM_ERROR": "Désolé, nous ne pouvons pas valider votre licence Steam.",
 
-        "TWITCH_PRIME_ERROR": "Désolé, nous ne pouvons pas valider votre licence steam.",
+        "TWITCH_PRIME_ERROR": "Désolé, nous ne pouvons pas valider votre licence Twitch Prime.",
 
         "LOST_DLC": "Désolé, la licence de votre DLC n'a pas été trouvée. Retour au menu...",
 
@@ -34,19 +34,19 @@
 
         "CANCEL": "ANNULER",
 
-        "SELECT": "SÉLECTIONNER",
+        "SELECT": "CHOISIR",
 
         "OR": "Ou",
 
-        "ON": "On",
+        "ON": "Oui",
 
-        "OFF": "Off",
+        "OFF": "Non",
 
-        "HIDE": "CACHÉ",
+        "HIDE": "CACHER",
 
-        "UNHIDE": "MONTRÉ",
+        "UNHIDE": "VOIR",
 
-        "JOIN": "Rejoindre!",
+        "JOIN": "Go !",
 
         "PLAY": "JOUER",
 
@@ -56,11 +56,11 @@
 
         "BACK_TO_PACK": "RETOUR",
 
-        "PLAY_DESCRIPTION": "Créer un salon & jouer!",
+        "PLAY_DESCRIPTION": "Créer un salon et jouer !",
 
-        "SETTINGS_DESCRIPTION": "Mode familial, option d'audience, & plus.",
+        "SETTINGS_DESCRIPTION": "Mode familial, option public et plus encore.",
 
-        "LEADERBOARD_DESCRIPTION": "Garder les scores des dernières parties.",
+        "LEADERBOARD_DESCRIPTION": "Suivre les statistiques de vos dernières parties.",
 
         "BACK_TO_PACK_DESCRIPTION": "Retourner au menu du pack.",
 
@@ -68,33 +68,33 @@
 
         "LEADERBOARD_TITLE": "CLASSEMENT",
 
-        "CONNECTING": "Connexion aux services jackbox games",
+        "CONNECTING": "Connexion aux services Jackbox Games",
 
-        "CONNECTING_DELAY": "Cela prend du temps...<br>Veuillez vérifeir votre connexion internet.",
+        "CONNECTING_DELAY": "Cela prend du temps...<br>Veuillez vérifier votre connexion Internet.",
 
-        "GO_TO": "Aller à",
+        "GO_TO": "Allez sur",
 
-        "JOIN_ON_YOUR_DEVICE": "Sur votre appareil pour rejoindre",
+        "JOIN_ON_YOUR_DEVICE": "sur votre appareil mobile pour rejoindre la partie",
 
-        "USING_ROOM_CODE": "utilisant le code de salle",
+        "USING_ROOM_CODE": "avec le code du salon",
 
         "EVERYBODYS_IN": "TOUT LE MONDE EST LÀ",
 
-        "PRESS": "APPUYER",
+        "PRESS": "PRESSEZ",
 
-        "TO_START": "POUR DÉMARRER",
+        "TO_START": "POUR JOUER",
 
         "TO_CANCEL": "POUR ANNULER",
 
-        "JOIN_AUDIENCE": "Rejoindre l'audience !",
+        "JOIN_AUDIENCE": "Rejoignez le public !",
 
-        "AUDIENCE": "AUDIENCE",
+        "AUDIENCE": "PUBLIC",
 
         "PLAY_AGAIN_WITH": "REJOUER AVEC",
 
-        "PLAY_AGAIN": "REJOUER?",
+        "PLAY_AGAIN": "REJOUER ?",
 
-        "SAME_PLAYERS": "MÊME JOUEURS",
+        "SAME_PLAYERS": "MÊMES JOUEURS",
 
         "LOBBY_OR": "OU",
 
@@ -122,9 +122,9 @@
 
         "NUMBER_10": "dix",
 
-        "FULL_SCREEN": "Mode Plein-écran",
+        "FULL_SCREEN": "Mode plein écran",
 
-        "FULL_SCREEN_DESCRIPTION": "Faire en sorte que le jeu utilise tout....l'écran.",
+        "FULL_SCREEN_DESCRIPTION": "Faire en sorte que le jeu prenne tout.... l'écran.",
 
         "VOLUME": "Volume principal",
 
@@ -132,61 +132,61 @@
 
         "VOLUME_HOST": "Volume du présentateur",
 
-        "VOLUME_HOST_DESCRIPTION": "Couper le son de l'host si vous souhaitez être confus et seul.",
+        "VOLUME_HOST_DESCRIPTION": "Baissez le présentateur si vous aimez être seul et perdu.",
 
         "VOLUME_SFX": "Volume des effets sonores",
 
-        "VOLUME_SFX_DESCRIPTION": "Nous avons travaillé dur sur les sons de pets, mais vous pouvez les couper si vous le souhaitez.",
+        "VOLUME_SFX_DESCRIPTION": "Nous avons travaillé dur sur ces bruits de pets, mais vous pouvez les baisser si vous voulez.",
 
-        "VOLUME_MUSIC": "Volumr de la musique",
+        "VOLUME_MUSIC": "Volume de la musique",
 
-        "VOLUME_MUSIC_DESCRIPTION": "Couper notre magnifique musique. On s'en fiche.",
+        "VOLUME_MUSIC_DESCRIPTION": "Baissez notre magnifique musique. On s'en fiche.",
 
         "FAMILY_FRIENDLY": "Mode familial",
 
-        "FAMILY_FRIENDLY_DESCRIPTION": "Désactiver pour éviter le contenu le plus provoquant...venant du jeu. Nous ne pouvons pas controler nos joueurs.",
+        "FAMILY_FRIENDLY_DESCRIPTION": "Activez pour éviter le contenu le plus osé... du jeu. Nous ne contrôlons pas les joueurs.",
 
-        "AUDIENCE_MODE": "Audience",
+        "AUDIENCE_MODE": "Public",
 
-        "AUDIENCE_MODE_DESCRIPTION": "Activer pour permettre aux non-joueurs de rejoindre et affecter la partie.",
+        "AUDIENCE_MODE_DESCRIPTION": "Activez pour que des non-joueurs puissent rejoindre et influencer la partie.",
 
-        "TWITCH_REQUIRED": "Nécessite Twitch",
+        "TWITCH_REQUIRED": "Twitch obligatoire",
 
-        "TWITCH_REQUIRED_DESCRIPTION": "Nécessite que les joueurs soient connectés à Twitch pour rejoindre la partie. recommandé uniquement pour les parties streamées.",
+        "TWITCH_REQUIRED_DESCRIPTION": "Les joueurs doivent être connectés à Twitch pour rejoindre la partie. Recommandé uniquement pour les parties diffusées en direct.",
 
         "MANUAL_CENSORING": "Censure manuelle",
 
-        "MANUAL_CENSORING_DESCRIPTION": "Permet au VIP (le premier joueur qui a rejoint) de censurer les réponses des joueurs.",
+        "MANUAL_CENSORING_DESCRIPTION": "Permet au VIP (le premier joueur arrivé) de censurer les réponses des joueurs.",
 
         "POSTGAME_SHARING": "Partage après la partie",
 
-        "POSTGAME_SHARING_DESCRIPTION": "Permet aux joueurs de partager optionellement les réponses et scores de la partie sur les réseaux sociaux.",
+        "POSTGAME_SHARING_DESCRIPTION": "Permet aux joueurs de partager les réponses et les scores de la partie sur les réseaux sociaux.",
 
-        "START_GAMEPAD": "Démarrer la partie uniquement depuis le périphérique local",
+        "START_GAMEPAD": "Démarrer uniquement avec la manette",
 
-        "START_GAMEPAD_DESCRIPTION": "La partie doit être démarrée depuis le périphérique local, pas depuis les appareils des joueurs.",
+        "START_GAMEPAD_DESCRIPTION": "La partie doit être démarrée avec la manette, pas depuis les appareils des joueurs.",
 
-        "HIDE_ROOM_CODE": "Permet de masquer le code de salle",
+        "HIDE_ROOM_CODE": "Autoriser le masquage du code",
 
-        "HIDE_ROOM_CODE_DESCRIPTION": "Peremtt de masquer le code de salle pour éviter que les joueurs ne rejoignent trop tôt. Reccomandé uniquement pour les parties streamées.",
+        "HIDE_ROOM_CODE_DESCRIPTION": "Permet de masquer le code du salon pour éviter que des joueurs rejoignent trop tôt. Recommandé uniquement pour les parties diffusées en direct.",
 
         "SESSION_STATS": "Statistiques de la session",
 
-        "SESSION_STATS_DESCRIPTION": "Statistiques de la session de jeu actuelle (Ces Statistiques seront réinitialisées quand vous quittez la partie.)",
+        "SESSION_STATS_DESCRIPTION": "Statistiques de la session en cours (elles seront remises à zéro quand vous quitterez le jeu).",
 
         "SKIP_TUTORIAL": "Passer les tutoriels",
 
-        "SKIP_TUTORIAL_DESCRIPTION": "Passer les tutoriels si vous savez déja comment jouer.",
+        "SKIP_TUTORIAL_DESCRIPTION": "Passez les tutoriels si vous savez déjà jouer.",
 
         "TWITCH_STATS": "Statistiques Twitch",
 
-        "TWITCH_STATS_DESCRIPTION": "Stats from Twitch-locked games (These stats are saved even after you quit the game.)",
+        "TWITCH_STATS_DESCRIPTION": "Statistiques des parties réservées à Twitch (elles sont conservées même après avoir quitté le jeu).",
 
-        "EXTENDED_TIMERS": "Extended Timers",
+        "EXTENDED_TIMERS": "Temps prolongé",
 
-        "EXTENDED_TIMERS_DESCRIPTION": "Active de très longs timers. recommandé uniquement pour les parties streamées.",
+        "EXTENDED_TIMERS_DESCRIPTION": "Active des chronomètres très longs. Recommandé uniquement pour les parties diffusées en direct.",
 
-        "PLAYER_NAME": "Nom du Joueur",
+        "PLAYER_NAME": "Nom du joueur",
 
         "HIGH_SCORE": "Meilleur score",
 
@@ -194,33 +194,33 @@
 
         "GAMES_PLAYED": "Parties jouées",
 
-        "TOTAL_DATES": "Number of Dates",
+        "TOTAL_DATES": "Nombre de rendez-vous",
 
-        "AVERAGE_DATES": "Average Dates",
-
-        
-
-        "BLIND_BRACKET": "TOURNOI À  L'AVEUGLE",
-
-        "TRIPLE_BLIND_BRACKET" : "TOURNOI TRIPLE À L'AVEUGLE",
-
-
-
-        "OVERTIME": "PROLONGATION!",
+        "AVERAGE_DATES": "Moyenne de rendez-vous",
 
         
 
-        "SCORE": "SCORE",
+        "BLIND_BRACKET": "TOURNOI À L'AVEUGLE",
+
+        "TRIPLE_BLIND_BRACKET" : "TOURNOI EN TRIPLE AVEUGLE",
+
+
+
+        "OVERTIME": "PROLONGATION !",
+
+        
+
+        "SCORE": "FINAL",
 
         "SCORES": "SCORES",
 
-        "FINAL": "FINAL",
+        "FINAL": "SCORE",
 
         
 
         "BY": "PAR",
 
-        "BRACKET_WINNERS": "GAGNANT DU TOURNOI"
+        "BRACKET_WINNERS": "GAGNANTS DU TOURNOI"
 
     },
 
