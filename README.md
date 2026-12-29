@@ -10,7 +10,7 @@ Ce repository contient les traductions de la communauté française pour le jeu 
 | Survive The Internet  | ✅ | ✅ | ❌ | ✅ (IA) | Félcon | 
 | Monster Seeking Monster  | ✅ | ✅ | ✅ | ✅ (IA) | fizzrocks et [Alexis](https://github.com/AlexisL61) |
 | Bracketeering | ✅ | ✅ | ✅ | ✅ (IA) | the_sign_painter |
-| Civic Doodle | ❌ | ❌ | ❌ | ❌ | |
+| Civic Doodle | ✅ | ✅ | ❌ | ✅ (IA) | |
 
 ✅ Terminé</br>
 ⚪ Commencé mais non terminé</br>
